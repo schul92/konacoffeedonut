@@ -5,6 +5,9 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useParams } from 'next/navigation';
 import SubpageNav from '@/components/SubpageNav';
+import daily from '../../../../content/blog/cards.json';
+
+type Card = { slug: string; readTime: number; text: Record<string, { title: string; excerpt: string; category: string }> };
 
 const content = {
   en: {
@@ -2618,7 +2621,15 @@ const categoryColors: Record<string, string> = {
 export default function BlogPage() {
   const params = useParams();
   const locale = (params?.locale as string) || 'en';
-  const t = content[locale as keyof typeof content] || content.en;
+  const base = content[locale as keyof typeof content] || content.en;
+  // The first hand-written post stays the large one; the daily posts follow it, newest first.
+  const dailyCards = (daily as Card[]).map((p) => ({
+    slug: p.slug,
+    image: `/images/blog/${p.slug}.jpeg`,
+    readTime: p.readTime,
+    ...(p.text[locale] ?? p.text.en),
+  }));
+  const t = { ...base, posts: [base.posts[0], ...dailyCards, ...base.posts.slice(1)] };
 
   return (
     <main className="min-h-screen bg-[#faf8f5]">
@@ -2694,7 +2705,7 @@ export default function BlogPage() {
               className="group"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: index * 0.08 }}
+              transition={{ duration: 0.5, delay: (index % 3) * 0.08 }}
               viewport={{ once: true }}
             >
               <Link href={`/${locale}/blog/${post.slug}`} className="block">
