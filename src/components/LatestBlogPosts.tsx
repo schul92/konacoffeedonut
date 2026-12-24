@@ -1,9 +1,11 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import daily from '../../content/blog/cards.json';
 
 // Home-page "New on the blog" strip. The home page is the most-crawled URL on the site, so linking the newest
 // posts from here is what gets them crawled (most were "Discovered – currently not indexed" in GSC).
-// Keep the newest posts first; 8 cards = two rows on desktop.
+// 8 cards = two rows on desktop: the 4 newest daily posts, then 4 of the posts below, moving along one place with
+// every new daily post so that each of them gets a turn.
 type L = 'en' | 'ja' | 'ko' | 'zh' | 'es';
 
 const POSTS: { slug: string; title: Record<L, string> }[] = [
@@ -16,6 +18,14 @@ const POSTS: { slug: string; title: Record<L, string> }[] = [
   { slug: 'rainy-day-waikiki-cafe', title: { en: 'Rainy Day in Waikiki: Warm Up on Kalākaua', ja: 'ワイキキ雨の日の過ごし方', ko: '와이키키 비 오는 날 코스', zh: '威基基下雨天去哪', es: 'Día de lluvia en Waikiki' } },
   { slug: 'family-kids-cafe-waikiki', title: { en: 'Family-Friendly Cafe in Waikiki', ja: 'ワイキキの子連れカフェ', ko: '와이키키 아이랑 가기 좋은 카페', zh: '威基基亲子咖啡店', es: 'Cafetería familiar en Waikiki' } },
 ];
+
+type Card = { slug: string; text: Record<L, { title: string }> };
+const NEWEST = (daily as Card[]).slice(0, 4).map((p) => ({
+  slug: p.slug,
+  title: Object.fromEntries(Object.entries(p.text).map(([l, c]) => [l, c.title])) as Record<L, string>,
+}));
+const TURN = daily.length % POSTS.length;
+const SHOWN = [...NEWEST, ...POSTS.slice(TURN), ...POSTS.slice(0, TURN)].slice(0, 8);
 
 const HEAD: Record<L, { title: string; all: string }> = {
   en: { title: 'New on the Blog', all: 'All posts →' },
@@ -38,7 +48,7 @@ export default function LatestBlogPosts({ locale = 'en' }: { locale?: string }) 
           </Link>
         </div>
         <ul className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-5">
-          {POSTS.map((p) => (
+          {SHOWN.map((p) => (
             <li key={p.slug}>
               <Link
                 href={`/${loc}/blog/${p.slug}`}

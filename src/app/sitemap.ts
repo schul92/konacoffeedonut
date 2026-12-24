@@ -1,5 +1,7 @@
 import { MetadataRoute } from 'next';
 import { locales } from '@/i18n';
+import { dailyCards as posts } from '@/lib/dailyPosts';
+import refreshed from '../../content/blog-refreshed.json';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.konacoffeedonut.com';
@@ -62,6 +64,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/blog/thai-tea-waikiki': new Date('2026-11-02T00:00:00.000Z'),
     '/blog/what-is-lilikoi': new Date('2026-11-02T00:00:00.000Z'),
   };
+
+  // Older posts rewritten by the daily blog: { "<slug>": "YYYY-MM-DD" }
+  for (const [slug, day] of Object.entries(refreshed as Record<string, string>)) routeLastModified[`/blog/${slug}`] = new Date(day);
 
   const routes = [
     '',
@@ -380,6 +385,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
       });
     });
   });
+
+  // Daily posts (content/blog/*.json) are written in all five languages, Spanish included.
+  for (const post of posts) {
+    const languages = Object.fromEntries([...locales, 'x-default'].map((l) => [l, `${baseUrl}/${l === 'x-default' ? 'en' : l}/blog/${post.slug}`]));
+    for (const locale of locales)
+      sitemap.push({
+        url: `${baseUrl}/${locale}/blog/${post.slug}`,
+        lastModified: new Date(post.updated ?? post.date),
+        changeFrequency: 'weekly',
+        priority: 0.85,
+        alternates: { languages },
+      });
+  }
+  if (posts[0]) for (const e of sitemap) if (/\/\w\w(\/blog)?$/.test(e.url)) e.lastModified = new Date(posts[0].date);
 
   // Note: Anchor-linked sections (#menu, #location, #about) are NOT included
   // in sitemap as they share the same canonical URL as their parent pages,

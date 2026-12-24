@@ -52,6 +52,8 @@ export interface BlogConfig {
   dateModified?: string;
   /** Contextual internal links rendered before the FAQ (path is locale-relative, e.g. "/blog/what-is-bingsu"). */
   related?: { path: string; label: Record<Locale, string> }[];
+  /** Pages the facts came from, listed after the FAQ. */
+  sources?: { title: string; url: string }[];
 }
 
 const STORE = {
@@ -73,6 +75,7 @@ const t = (loc: Locale, key: string) => {
     backToBlog: { en: '← All Blogs', ja: '← ブログ一覧', ko: '← 블로그 목록', zh: '← 所有博客', es: '← Todos los Blogs' },
     pickFor: { en: 'Best Pick For You', ja: 'おすすめ', ko: '추천', zh: '推荐', es: 'Recomendado' },
     related: { en: 'Keep Reading', ja: '関連記事', ko: '함께 읽기', zh: '相关阅读', es: 'Sigue leyendo' },
+    sources: { en: 'Sources', ja: '参考資料', ko: '참고 자료', zh: '参考资料', es: 'Fuentes' },
     tasteItLead: {
       en: 'Ready to taste it for yourself? See our',
       ja: '実際に味わってみませんか？',
@@ -349,6 +352,22 @@ export default function RevenueBlogPost({ locale, config, content }: Props) {
               ))}
             </div>
           </section>
+
+          {/* SOURCES */}
+          {config.sources && config.sources.length > 0 && (
+            <section className="mb-12 text-sm text-stone-500">
+              <h2 className="font-semibold text-stone-600 mb-2">{t(locale, 'sources')}</h2>
+              <ul className="space-y-1">
+                {config.sources.map(s => (
+                  <li key={s.url}>
+                    <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-stone-700">
+                      {s.title}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           {/* FINAL CTA */}
           <motion.div
