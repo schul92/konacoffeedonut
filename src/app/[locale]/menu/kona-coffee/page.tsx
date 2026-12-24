@@ -6,6 +6,10 @@ import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import { Coffee, MapPin, Clock, Leaf, Award, ThermometerSun } from 'lucide-react';
 import JoinTeamCTA from '@/components/JoinTeamCTA';
+import { menuItemCategories } from '@/lib/menuItems';
+
+// The real board: names and prices from menuItems.ts.
+const coffeeItems = menuItemCategories.find((c) => c.id === 'coffee')!.items.map((i) => ({ name: i.name, desc: (i.price ?? '').split(' / ').map((p) => `$${p}`).join(' / ') }));
 
 const translations = {
   en: {
@@ -30,14 +34,6 @@ const translations = {
     },
     menu: {
       title: "Our Coffee Menu",
-      items: [
-        { name: "Kona Coffee (Hot)", desc: "Classic brewed Honolulu Coffee" },
-        { name: "Kona Coffee (Iced)", desc: "Cold brewed for smooth, refreshing taste" },
-        { name: "Kona Latte", desc: "Espresso with steamed milk, Kona style" },
-        { name: "Kona Cappuccino", desc: "Rich espresso with foamed milk" },
-        { name: "Kona Americano", desc: "Espresso with hot water, smooth & bold" },
-        { name: "Kona Mocha", desc: "Chocolate meets Kona coffee perfection" },
-      ],
     },
     cta: {
       title: "Taste the Aloha Spirit",
@@ -69,14 +65,6 @@ const translations = {
     },
     menu: {
       title: "コーヒーメニュー",
-      items: [
-        { name: "コナコーヒー（ホット）", desc: "ホノルルコーヒーをドリップで" },
-        { name: "コナコーヒー（アイス）", desc: "水出しで滑らかな味わい" },
-        { name: "コナラテ", desc: "エスプレッソとスチームミルク" },
-        { name: "コナカプチーノ", desc: "リッチなエスプレッソとフォームミルク" },
-        { name: "コナアメリカーノ", desc: "エスプレッソとお湯でピュアな味" },
-        { name: "コナモカ", desc: "チョコレートとコナコーヒーの完璧な出会い" },
-      ],
     },
     cta: {
       title: "アロハスピリットを味わう",
@@ -108,14 +96,6 @@ const translations = {
     },
     menu: {
       title: "커피 메뉴",
-      items: [
-        { name: "코나 커피 (핫)", desc: "클래식 드립 호놀룰루 커피" },
-        { name: "코나 커피 (아이스)", desc: "콜드브루로 부드럽고 상쾌한 맛" },
-        { name: "코나 라떼", desc: "에스프레소와 스팀 밀크" },
-        { name: "코나 카푸치노", desc: "리치한 에스프레소와 거품 밀크" },
-        { name: "코나 아메리카노", desc: "에스프레소와 뜨거운 물로 순수한 맛" },
-        { name: "코나 모카", desc: "초콜릿과 코나 커피의 완벽한 만남" },
-      ],
     },
     cta: {
       title: "알로하 스피릿을 맛보세요",
@@ -147,14 +127,6 @@ const translations = {
     },
     menu: {
       title: "咖啡菜单",
-      items: [
-        { name: "科纳咖啡（热）", desc: "经典滴滤檀香山咖啡" },
-        { name: "科纳咖啡（冰）", desc: "冷萃顺滑清爽" },
-        { name: "科纳拿铁", desc: "浓缩咖啡配蒸奶" },
-        { name: "科纳卡布奇诺", desc: "浓郁浓缩咖啡配奶泡" },
-        { name: "科纳美式", desc: "浓缩咖啡配热水，纯粹醇厚" },
-        { name: "科纳摩卡", desc: "巧克力与科纳咖啡的完美邂逅" },
-      ],
     },
     cta: {
       title: "品味阿罗哈精神",
@@ -307,7 +279,7 @@ export default function KonaCoffeePage() {
           </motion.h2>
 
           <div className="grid sm:grid-cols-2 gap-4">
-            {t.menu.items.map((item, index) => (
+            {coffeeItems.map((item, index) => (
               <motion.div
                 key={index}
                 initial={{ opacity: 0, x: index % 2 === 0 ? -20 : 20 }}

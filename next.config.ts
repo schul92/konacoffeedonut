@@ -33,7 +33,16 @@ const nextConfig: NextConfig = {
   // the old target. Keep the URL in sync with src/lib/orderLinks.ts.
   async redirects() {
     const orderOnlineUrl = 'https://kona-coffee-donut-honolulu.cloveronline.com';
+    // Pages merged on 2026-12-24: each said the same as a stronger page and Google had left most of them out.
+    const merged = {
+      'fresh-donuts': 'menu/mochi-donuts',
+      'gourmet-donuts': 'menu/mochi-donuts',
+      'malasada-hawaii': 'menu/malasada',
+      'breakfast-waikiki': 'blog/best-breakfast-waikiki',
+      'farm-to-donut': 'about-kona-coffee',
+    };
     return [
+      ...Object.entries(merged).map(([from, to]) => ({ source: `/:locale(en|ja|ko|zh|es)/${from}`, destination: `/:locale/${to}`, permanent: true })),
       { source: '/order', destination: orderOnlineUrl, permanent: false },
       { source: '/:locale(en|ja|ko|zh|es)/order', destination: orderOnlineUrl, permanent: false },
     ];
