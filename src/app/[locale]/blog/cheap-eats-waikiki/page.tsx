@@ -1067,7 +1067,7 @@ export default function CheapEatsWaikikiPage() {
                           {t.cta.menuBtn} <ArrowRight className="w-3.5 h-3.5" />
                         </Link>
                         <Link
-                          href={`/${locale}/breakfast-waikiki`}
+                          href={`/${locale}/blog/best-breakfast-waikiki`}
                           className="inline-flex items-center gap-1 text-sm font-medium text-emerald-700 hover:text-emerald-900 transition-colors"
                         >
                           {t.cta.breakfastBtn} <ArrowRight className="w-3.5 h-3.5" />
@@ -1209,7 +1209,7 @@ export default function CheapEatsWaikikiPage() {
                   {t.cta.menuBtn}
                 </Link>
                 <Link
-                  href={`/${locale}/breakfast-waikiki`}
+                  href={`/${locale}/blog/best-breakfast-waikiki`}
                   className="inline-flex items-center gap-2 bg-gray-50 backdrop-blur-sm text-gray-900 border border-gray-300 px-7 py-3.5 rounded-full font-semibold hover:bg-white/25 transition-colors"
                 >
                   {t.cta.breakfastBtn}

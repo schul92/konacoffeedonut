@@ -584,7 +584,7 @@ export default function MalasadaVsMochiDonutPage() {
               </Link>
               <span className="mx-3 text-gray-300">|</span>
               <Link
-                href={`/${locale}/malasada-hawaii`}
+                href={`/${locale}/menu/malasada`}
                 className="inline-flex items-center gap-2 text-amber-700 font-semibold hover:text-amber-900 transition-colors"
               >
                 {t.links.malasadaHawaii} <ArrowRight className="w-4 h-4" />

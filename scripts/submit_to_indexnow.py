@@ -11,7 +11,7 @@ Run this AFTER deploying (the URLs must be live):
 import json
 import urllib.request
 
-KEY = "88d9f1762ee441189b3d1a9e2788859e"  # matches /public/<KEY>.txt
+KEY = "be80f6ec-6f16-46f2-8bb5-d73e4b3937de"  # matches /public/<KEY>.txt; Bing refuses the older 88d9… key
 HOST = "www.konacoffeedonut.com"
 SITE = f"https://{HOST}"
 KEY_LOCATION = f"{SITE}/{KEY}.txt"

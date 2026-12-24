@@ -8,9 +8,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const defaultLastModified = new Date('2026-06-06T00:00:00.000Z');
   const routeLastModified: Record<string, Date> = {
     '': new Date('2026-11-02T00:00:00.000Z'), // meta + JSON-LD scope refresh
+    // Rewritten from the menu boards with prices
+    '/menu/kona-coffee': new Date('2026-12-24T00:00:00.000Z'),
+    '/menu/bingsu': new Date('2026-12-24T00:00:00.000Z'),
+    '/menu/malasada': new Date('2026-12-24T00:00:00.000Z'),
+    '/menu/acai-bowl': new Date('2026-12-24T00:00:00.000Z'),
+    '/menu/korean-corn-dog': new Date('2026-12-24T00:00:00.000Z'),
+    '/menu/mochi-donuts': new Date('2026-12-24T00:00:00.000Z'),
     '/menu': new Date('2026-06-27T00:00:00.000Z'), // menu-board price sync
-    '/menu/kona-coffee': new Date('2026-06-27T00:00:00.000Z'),
-    '/menu/bingsu': new Date('2026-06-27T00:00:00.000Z'),
     '/blog/what-is-bingsu': new Date('2026-06-09T00:00:00.000Z'),
     // Competitor-conquest batch (published Jun 26, 2026)
     '/blog/best-coffee-shops-waikiki': new Date('2026-06-26T00:00:00.000Z'),
@@ -77,11 +82,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/privacy-policy',
     '/terms-of-service',
     // SEO landing pages for high-value keywords
-    '/fresh-donuts',
-    '/gourmet-donuts',
-    '/breakfast-waikiki',
-    '/farm-to-donut',
-    '/malasada-hawaii',
     '/bingsu-waikiki',
     '/korean-corn-dog-waikiki',
     '/mochi-donuts-waikiki',
@@ -186,11 +186,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/faq': 0.8,
     '/privacy-policy': 0.3,
     '/terms-of-service': 0.3,
-    '/fresh-donuts': 0.85, // High-value SEO keyword page
-    '/gourmet-donuts': 0.85, // High-value SEO keyword page
-    '/breakfast-waikiki': 0.85, // High-value local SEO keyword page
-    '/farm-to-donut': 0.8, // Story/brand page
-    '/malasada-hawaii': 0.85, // High-value product SEO keyword page
     '/bingsu-waikiki': 0.85, // High-value product SEO keyword page
     '/korean-corn-dog-waikiki': 0.85, // High-value product SEO keyword page
     '/mochi-donuts-waikiki': 0.85, // High-value product SEO keyword page
@@ -279,11 +274,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/faq': 'monthly',
     '/privacy-policy': 'monthly',
     '/terms-of-service': 'monthly',
-    '/fresh-donuts': 'weekly',
-    '/gourmet-donuts': 'weekly',
-    '/breakfast-waikiki': 'weekly',
-    '/farm-to-donut': 'monthly',
-    '/malasada-hawaii': 'weekly',
     '/bingsu-waikiki': 'weekly',
     '/korean-corn-dog-waikiki': 'weekly',
     '/mochi-donuts-waikiki': 'weekly',
@@ -359,11 +349,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // canonical/hreflang signals consistent and avoids duplicate-content flags.
   const isBlogPost = (route: string) => route.startsWith('/blog/');
   // Landing pages whose copy is English on every locale: only /en is canonical.
-  const englishOnly = new Set(['/fresh-donuts', '/gourmet-donuts']);
   const localesForRoute = (route: string) =>
-    englishOnly.has(route)
-      ? locales.filter((loc) => loc === 'en')
-      : isBlogPost(route) ? locales.filter((loc) => loc !== 'es') : [...locales];
+    isBlogPost(route) ? locales.filter((loc) => loc !== 'es') : [...locales];
 
   // Add all routes for each (translated) locale with enhanced metadata
   routes.forEach((route) => {

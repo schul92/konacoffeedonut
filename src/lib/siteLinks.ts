@@ -20,8 +20,7 @@ const MAIN: [string, T][] = [
   ['/menu/bingsu', { en: 'Bingsu', ja: 'ピンス', ko: '빙수', zh: '韩式刨冰', es: 'Bingsu' }],
   ['/menu/acai-bowl', { en: 'Açaí bowls', ja: 'アサイーボウル', ko: '아사이볼', zh: '巴西莓碗', es: 'Bowls de açaí' }],
   ['/menu/korean-corn-dog', { en: 'Korean corn dogs', ja: '韓国式コーンドッグ', ko: '한국식 핫도그', zh: '韩式热狗', es: 'Hot dogs coreanos' }],
-  ['/breakfast-waikiki', { en: 'Breakfast in Waikīkī', ja: 'ワイキキの朝食', ko: '와이키키 아침', zh: '威基基早餐', es: 'Desayuno en Waikīkī' }],
-  ['/malasada-hawaii', { en: 'Malasadas in Hawaiʻi', ja: 'ハワイのマラサダ', ko: '하와이 말라사다', zh: '夏威夷马拉萨达', es: 'Malasadas en Hawái' }],
+  ['/blog/best-breakfast-waikiki', { en: 'Breakfast in Waikīkī', ja: 'ワイキキの朝食', ko: '와이키키 아침', zh: '威基基早餐', es: 'Desayuno en Waikīkī' }],
   ['/faq', { en: 'Questions', ja: 'よくある質問', ko: '자주 묻는 질문', zh: '常见问题', es: 'Preguntas' }],
 ];
 
