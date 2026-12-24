@@ -11,6 +11,8 @@ import GoogleAnalytics from '@/components/GoogleAnalytics';
 import MetaPixel from '@/components/MetaPixel';
 import PromoBanner from '@/components/PromoBanner';
 import SiteCredit from '@/components/SiteCredit';
+import SiteLinks from '@/components/SiteLinks';
+import { siteLinks } from '@/lib/siteLinks';
 import { seoSameAsUrls } from '@/lib/socialLinks';
 import "../globals.css";
 
@@ -308,6 +310,7 @@ export default async function LocaleLayout({
         <NextIntlClientProvider messages={messages}>
           {children}
         </NextIntlClientProvider>
+        <SiteLinks {...siteLinks(locale)} />
         <SiteCredit />
         <Analytics />
         <SpeedInsights />
