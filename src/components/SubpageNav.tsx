@@ -23,7 +23,7 @@ export default function SubpageNav({ locale }: SubpageNavProps) {
     <>
     {/* Spacer for fixed nav */}
     <div className="h-12" />
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-black/30 backdrop-blur-md border-b border-white/10">
+    <nav data-subpage-nav className="fixed top-0 left-0 right-0 z-50 bg-black/30 backdrop-blur-md border-b border-white/10">
       <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
         <Link
           href={`/${locale}`}
