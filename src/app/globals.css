@@ -138,3 +138,20 @@ body {
   background-image: radial-gradient(120% 80% at 50% -10%, var(--ad-bg2), transparent);
   color: var(--ad-fg);
 }
+
+/* The promo banner is fixed to the top as well and used to cover the Home, Order and Menu buttons of every subpage. */
+body:has([data-promo-banner]) [data-subpage-nav] {
+  top: 2.5rem;
+}
+@media (min-width: 640px) {
+  body:has([data-promo-banner]) [data-subpage-nav] {
+    top: 2.75rem;
+  }
+}
+
+/* Room for the bar at the foot of blog posts on phones (VisitBar) */
+@media (max-width: 767px) {
+  body:has([data-visit-bar]) {
+    padding-bottom: calc(4.25rem + env(safe-area-inset-bottom));
+  }
+}

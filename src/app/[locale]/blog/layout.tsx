@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import VisitBar from '@/components/VisitBar';
 
 const siteUrl = 'https://www.konacoffeedonut.com';
 
@@ -92,5 +93,10 @@ export default function BlogLayout({
 }: {
   children: React.ReactNode;
 }) {
-  return <>{children}</>;
+  return (
+    <>
+      {children}
+      <VisitBar />
+    </>
+  );
 }

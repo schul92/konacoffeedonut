@@ -30,11 +30,7 @@ export const trackMenuView = (menuCategory: string) => {
 
 // Directions Click Event
 export const trackDirectionsClick = () => {
-  trackEvent('get_directions', {
-    event_category: 'conversion',
-    event_label: 'Get Directions Button',
-  });
-
+  // GoogleAnalytics.tsx already sends get_directions for every link to Google Maps.
   if (typeof window !== 'undefined' && window.fbq) {
     window.fbq('track', 'FindLocation');
   }

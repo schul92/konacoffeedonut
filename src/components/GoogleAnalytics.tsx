@@ -47,7 +47,7 @@ export default function GoogleAnalytics({ measurementId }: GoogleAnalyticsProps)
             if (domain.includes('google')) return 'google';
             if (domain.includes('facebook') || domain.includes('fb')) return 'facebook';
             if (domain.includes('instagram')) return 'instagram';
-            if (domain.includes('x.com') || domain.includes('twitter') || domain.includes('t.co')) return 'x';
+            if (['x.com', 'www.x.com', 'twitter.com', 'www.twitter.com', 't.co'].includes(domain)) return 'x';
             if (domain.includes('bsky.app')) return 'bluesky';
             if (domain.includes('yelp')) return 'yelp';
             if (domain.includes('tripadvisor')) return 'tripadvisor';
@@ -113,7 +113,7 @@ export default function GoogleAnalytics({ measurementId }: GoogleAnalyticsProps)
               }
 
               // Track specific important links
-              if (link.href.includes('google.com/maps')) {
+              if (link.href.includes('google.com/maps') || link.hostname === 'maps.google.com') {
                 gtag('event', 'get_directions', {
                   method: 'google_maps',
                   location: 'Waikiki',
@@ -127,7 +127,7 @@ export default function GoogleAnalytics({ measurementId }: GoogleAnalyticsProps)
                 });
               }
 
-              if (link.href.includes('x.com') || link.href.includes('twitter.com') || link.href.includes('t.co')) {
+              if (['x.com', 'www.x.com', 'twitter.com', 'www.twitter.com', 't.co'].includes(link.hostname)) {
                 gtag('event', 'social_click', {
                   platform: 'x',
                   location: link.closest('section')?.id || 'unknown',

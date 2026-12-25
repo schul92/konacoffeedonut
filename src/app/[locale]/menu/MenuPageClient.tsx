@@ -47,7 +47,7 @@ export default function MenuPageClient({ locale }: MenuPageClientProps) {
     <div className="min-h-screen bg-[#FBF4E4] text-stone-900">
       {/* Top bar */}
       <header className="sticky top-0 z-40 bg-[#FBF4E4]/95 backdrop-blur border-b border-stone-200/70">
-        <div className="max-w-7xl mx-auto px-4 md:px-6 py-3 md:py-4 grid grid-cols-3 items-center">
+        <div className="max-w-7xl mx-auto px-4 md:px-6 py-3 md:py-4 grid grid-cols-[auto_minmax(0,1fr)_auto] gap-3 sm:grid-cols-3 sm:gap-0 items-center">
           <div className="flex items-center gap-3">
             <Link
               href={`/${locale}`}
@@ -61,7 +61,7 @@ export default function MenuPageClient({ locale }: MenuPageClientProps) {
             </Link>
           </div>
 
-          <Link href={`/${locale}`} className="flex justify-center" aria-label="Kona Coffee Donut? home">
+          <Link href={`/${locale}`} className="flex min-w-0 justify-start sm:justify-center" aria-label="Kona Coffee Donut? home">
             <Image
               src="/konacoffee.webp"
               alt="Kona Coffee Donut?"
@@ -69,7 +69,7 @@ export default function MenuPageClient({ locale }: MenuPageClientProps) {
               height={21}
               sizes="200px"
               priority
-              className="h-6 md:h-7 w-auto"
+              className="h-auto max-h-6 w-auto max-w-full object-contain md:max-h-7"
             />
           </Link>
 
