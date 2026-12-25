@@ -13,799 +13,555 @@ import SubpageNav from '@/components/SubpageNav';
 const content = {
   en: {
     hero: {
-      title: 'Best Malasadas in Waikiki',
-      subtitle: 'Where to Find Fresh, Sugar-Rolled Portuguese-Hawaiian Donuts (2026)',
-      updated: 'Updated October 2026',
-      readTime: '7 min read',
+      title: 'Malasadas in Waikiki: Where to Buy One and What to Order',
+      subtitle: 'Classic from $3.95, cream from $4.95, about a 5-minute walk from Waikīkī Beach',
+      updated: 'Updated December 2026',
+      readTime: '5 min read',
     },
     definition: {
-      title: 'What Makes the Best Malasada?',
-      text: 'A <strong>malasada</strong> is a <strong>Portuguese-Hawaiian fried donut</strong> — a ball of light yeast dough fried until golden, then rolled in sugar. Unlike a classic ring donut, a malasada has <strong>no hole</strong> and is often <strong>filled</strong> with custard, haupia (coconut), or chocolate. The best malasadas share a few things: they are <strong>fried fresh and served warm</strong>, <strong>light and airy</strong> inside (never greasy), and finished with an even sugar coating. Waikiki is one of the best places to grab one — and at <strong>Kona Coffee Donut?</strong> you can enjoy a fresh malasada with 100% Kona coffee just about 5 minutes from Waikiki Beach.',
+      title: 'Where can you get a malasada within walking distance in Waikiki?',
+      text: 'You can buy malasadas at <strong>Kona Coffee Donut?, 2142 Kalākaua Ave</strong>, about a 5-minute walk from Waikīkī Beach, <strong>7 AM to 9 PM every day</strong>. A classic malasada is <strong>$3.95</strong> and a cream malasada is <strong>$4.95</strong>. Both come in packs of 3, 6 and 12. Want a hot one? Ask at the counter which malasadas were fried last, and eat yours right away.',
     },
     history: {
-      title: 'A Short History of the Malasada',
-      subtitle: 'From Madeira and the Azores to a Hawaii Icon',
-      p1: 'The malasada arrived in Hawaii with <strong>Portuguese immigrants in the 1800s</strong>, many from the islands of Madeira and the Azores who came to work on Hawaii\'s sugar plantations. They brought their home recipe for "massa sovada" — soft, enriched fried dough dusted in sugar — and it quickly found a place in island kitchens.',
-      p2: 'Traditionally, malasadas were made on <strong>Shrove Tuesday (Fat Tuesday)</strong>, the day before Lent, as a way to use up the butter, sugar, and eggs in the house before the fasting season. In Hawaii that custom became <strong>Malasada Day</strong>, and to this day bakeries see long lines every Fat Tuesday.',
-      p3: 'Over generations the malasada moved from a once-a-year treat to an <strong>everyday Hawaii staple</strong>. Local bakeries and donut shops made them famous, and today the warm, sugar-rolled malasada is one of the most beloved sweets in the islands — right alongside shave ice and mochi.',
-      p4: 'So what should you look for when buying one? A great malasada is <strong>fried to order or clearly fresh</strong>, still warm, golden (not dark or oily), light and airy when you bite in, and evenly coated in sugar. If you can pair it with good coffee, even better.',
+      title: 'Classic or Cream?',
+      subtitle: 'The one choice to make before you order',
+      p1: '<strong>Classic, $3.95.</strong> Fried yeast dough with no hole and no filling. There are three: Original (rolled in sugar), Cinnamon and Ube. Pick this if you want to taste the dough.',
+      p2: '<strong>Cream, $4.95.</strong> The same kind of round malasada with a filling inside. There are six: Custard, Ube Cream, Nutella, Macadamia Nut, Coconut and Red Bean.',
+      p3: 'Our most ordered malasada is a single cream one. A single classic is next. If it is your first malasada and you are sharing, get one of each for $8.90.',
+      p4: 'Ube appears on both lists. <strong>Ube</strong> is a classic with no filling. <strong>Ube Cream</strong> is the filled one. Say which you want when you order.',
     },
     comparison: {
-      title: 'What Makes the Best Malasada',
-      subtitle: 'A Quick Quality Checklist',
-      intro: 'Not all malasadas are created equal. Here is what separates a great one from a forgettable one — use this when you are deciding where to stop:',
+      title: 'Malasada Prices for 1, 3, 6 and 12',
+      subtitle: 'Register prices, checked December 25, 2026',
+      intro: 'Three is the smallest pack, and it already gets you the lower price per piece. Six and twelve cost the same per piece as three, so buy only what you will eat.',
       headers: {
-        feature: 'What to look for',
-        bingsu: 'Best',
-        shavedIce: 'OK',
-        kakigori: 'Skip',
+        feature: 'How many',
+        bingsu: 'Classic',
+        shavedIce: 'Cream',
+        kakigori: 'Price per piece',
       },
       rows: [
-        {
-          feature: 'Freshness',
-          bingsu: 'Fried to order, served warm',
-          shavedIce: 'Made earlier, sitting out',
-          kakigori: 'Cold and dense',
-        },
-        {
-          feature: 'Texture',
-          bingsu: 'Light and airy inside',
-          shavedIce: 'A little doughy but ok',
-          kakigori: 'Heavy or greasy',
-        },
-        {
-          feature: 'Sugar',
-          bingsu: 'Even, generous coating',
-          shavedIce: 'Sparse or patchy',
-          kakigori: 'Soggy, melted-in sugar',
-        },
-        {
-          feature: 'Fillings',
-          bingsu: 'Haupia / custard option',
-          shavedIce: 'Plain sugar only',
-          kakigori: 'No fresh options',
-        },
-        {
-          feature: 'Pairing',
-          bingsu: 'With 100% Kona coffee',
-          shavedIce: 'Standard drip coffee',
-          kakigori: 'No drink offered',
-        },
-        {
-          feature: 'Verdict',
-          bingsu: 'Eat it warm, on the spot',
-          shavedIce: 'Fine in a pinch',
-          kakigori: 'Worth waiting for a fresh one',
-        },
+        { feature: '1', bingsu: '$3.95', shavedIce: '$4.95', kakigori: '$3.95 classic, $4.95 cream' },
+        { feature: '3', bingsu: '$11.25', shavedIce: '$14.25', kakigori: '$3.75 classic, $4.75 cream' },
+        { feature: '6', bingsu: '$22.50', shavedIce: '$28.50', kakigori: '$3.75 classic, $4.75 cream' },
+        { feature: '12', bingsu: '$45.00', shavedIce: '$57.00', kakigori: '$3.75 classic, $4.75 cream' },
       ],
-      note: 'The single biggest factor is freshness. A malasada eaten warm, minutes after frying, beats a cold one every time — which is exactly why grabbing one fresh in Waikiki is the way to do it.',
+      note: 'The malasada ice cream sandwich is separate: $8.95 each, in eight flavors.',
     },
     types: {
-      title: 'Malasada Flavors & Fillings to Try',
-      subtitle: 'From Classic Sugar to Haupia and Beyond',
+      title: 'Every Malasada on Our Menu',
+      subtitle: 'Six cream fillings and three classics',
       items: [
-        {
-          name: 'Original Sugar',
-          korean: 'The classic',
-          description: 'The one that started it all — a plain malasada fried fresh and rolled in granulated sugar. No filling, nothing to hide behind: just warm, airy dough and a crackly sweet coating. If you only try one, make it this. It is the best test of whether a shop fries them right.',
-          icon: '🍩',
-        },
-        {
-          name: 'Custard-Filled',
-          korean: 'Rich & creamy',
-          description: 'A classic malasada injected with smooth vanilla custard. The warm dough and cool, creamy center are a perfect contrast, and it is the most popular filled flavor for a reason. Great with a strong coffee to balance the sweetness.',
-          icon: '🍮',
-        },
-        {
-          name: 'Haupia (Coconut)',
-          korean: 'Island favorite',
-          description: 'Filled with haupia — a silky Hawaiian coconut pudding. This is the most "local" of the fillings and a must-try if you want something that tastes like the islands. Light, fragrant, and not too sweet.',
-          icon: '🥥',
-        },
-        {
-          name: 'Chocolate',
-          korean: 'Crowd-pleaser',
-          description: 'A malasada filled with rich chocolate or chocolate cream. The kids\' favorite and an easy win for anyone with a sweet tooth. Pairs especially well with the chocolatey notes in a good Kona coffee.',
-          icon: '🍫',
-        },
-        {
-          name: 'Li Hing & Seasonal',
-          korean: 'Limited / fun',
-          description: 'From li hing mui sugar (the sweet-salty-tangy local favorite) to seasonal fruit and lilikoi (passion fruit) fillings, these rotating flavors are a fun way to taste something you cannot get on the mainland. Ask what is fresh that day.',
-          icon: '🌺',
-        },
+        { name: 'Custard', korean: 'Cream, $4.95', description: 'Custard inside a sugared malasada. The easy first choice if you want a filling.', icon: '🍮' },
+        { name: 'Ube Cream', korean: 'Cream, $4.95', description: 'Purple yam cream. Ube is mild, sweet and a little nutty.', icon: '💜' },
+        { name: 'Nutella', korean: 'Cream, $4.95', description: 'Chocolate and hazelnut spread. This is the one for chocolate fans.', icon: '🍫' },
+        { name: 'Macadamia Nut', korean: 'Cream, $4.95', description: 'A macadamia nut filling. Pick this if you like nuts but not chocolate.', icon: '🌰' },
+        { name: 'Coconut', korean: 'Cream, $4.95', description: 'A coconut filling. If you came looking for haupia, the Hawaiian coconut pudding, this is the closest flavor we have.', icon: '🥥' },
+        { name: 'Red Bean', korean: 'Cream, $4.95', description: 'Sweet red bean, the filling you may know from Japanese and Korean buns.', icon: '🫘' },
+        { name: 'Original', korean: 'Classic, $3.95', description: 'Plain dough rolled in sugar. No filling.', icon: '🍩' },
+        { name: 'Cinnamon', korean: 'Classic, $3.95', description: 'The classic with cinnamon. No filling. Good with black coffee.', icon: '🤎' },
+        { name: 'Ube', korean: 'Classic, $3.95', description: 'The purple yam version of the classic. No filling.', icon: '🍠' },
       ],
     },
     whyHawaii: {
-      title: 'Why Get Malasadas in Waikiki',
+      title: 'What Time Are Malasadas Freshest?',
       points: [
-        {
-          title: 'A Hawaii Icon, At the Source',
-          description: 'The malasada is a true Hawaii classic with deep Portuguese roots. Eating one in the islands — where it became famous — is part of the experience. Waikiki puts that icon within easy reach, no long drive required.',
-        },
-        {
-          title: 'Best Eaten Warm and Fresh',
-          description: 'Malasadas are at their absolute best minutes out of the fryer, when the inside is still warm and airy and the sugar is crackly. Grabbing one fresh nearby beats buying a box that has been sitting for hours.',
-        },
-        {
-          title: 'Perfect with 100% Kona Coffee',
-          description: 'A warm, sugary malasada and a cup of 100% Kona coffee is one of the great island pairings. The coffee\'s smooth, low-acid richness cuts the sweetness perfectly — and Kona coffee is grown right here in Hawaii.',
-        },
-        {
-          title: 'About 5 Minutes from Waikiki Beach',
-          description: 'You do not have to plan a special trip. A fresh malasada is a quick walk or short ride from the sand — easy to grab, easy to share, and the perfect shareable treat for a box on the way to or from the beach.',
-        },
+        { title: 'Time since the fryer matters most', description: 'A malasada is best soon after frying, while the inside is warm. We cannot promise you a set time, so ask which ones came out last.' },
+        { title: 'For breakfast: from 7 AM', description: 'We open at 7 AM. Come then if you want a malasada and coffee before the beach. A classic and a Kona Coffee ($7.00) come to $10.95.' },
+        { title: 'For the afternoon: after the beach', description: 'We are about 5 minutes on foot from the sand. On a hot day, this is a good hour for the malasada ice cream sandwich.' },
+        { title: 'For dessert: before 9 PM', description: 'We close at 9 PM. If you want one certain filling, come earlier in the evening or call (808) 260-1835 to ask what is left.' },
       ],
     },
     whereToGet: {
-      title: 'Where to Get Fresh Malasadas in Waikiki',
-      intro: 'Craving a fresh, warm malasada in Waikiki? Kona Coffee Donut? is an easy stop.',
+      title: 'How to Find Us',
+      intro: 'We are on Kalākaua Avenue, the main street through Waikīkī. You do not need a car.',
       shop: {
         name: 'Kona Coffee Donut?',
-        address: '2142 Kalakaua Ave, Honolulu, HI 96815',
-        description: 'Right on Kalākaua Avenue in the heart of Waikiki, Kona Coffee Donut? serves fresh malasadas alongside mochi donuts and 100% Kona coffee. It is about a 5-minute walk from Waikiki Beach, so you can grab a warm, sugar-rolled malasada and a cup of real Hawaiian coffee without going out of your way.',
+        address: '2142 Kalākaua Ave, Honolulu, HI 96815',
+        description: 'Order at the counter: say classic or cream, then the flavor, then how many. We also make mochi donuts and coffee, so one stop can cover people who want different things.',
         highlights: [
-          'Fresh malasadas — original sugar plus filled options',
-          'Paired with smooth 100% Kona coffee',
-          'About 5 minutes from Waikiki Beach',
-          'Open daily 7AM–9PM — great for a treat any time',
+          'Open 7 AM to 9 PM every day',
+          'About a 5-minute walk from Waikīkī Beach',
+          'Nine malasadas: three classic, six cream',
+          'Phone: (808) 260-1835',
         ],
       },
       cta: 'View the Malasada Menu',
     },
     howToEat: {
-      title: 'How to Enjoy a Malasada',
-      subtitle: 'Get the Most Out of Every Bite',
+      title: 'What to Order',
+      subtitle: 'Four orders that work',
       tips: [
-        {
-          title: 'Eat It Warm, Same Day',
-          description: 'A malasada is at its best within minutes of frying, while the inside is still warm and airy. Try to eat it the same day you buy it — ideally on the spot. A warm malasada and a cold one are almost two different desserts.',
-        },
-        {
-          title: 'Get It with a Kona Coffee',
-          description: 'The sweetness of a sugar-rolled malasada is made for coffee. A cup of smooth, low-acid 100% Kona coffee is the perfect partner — order them together and alternate bites and sips.',
-        },
-        {
-          title: 'Try a Filled One',
-          description: 'If you have only ever had plain, branch out. A haupia (coconut) or custard malasada adds a cool, creamy center that contrasts beautifully with the warm dough. It is an easy way to taste something new.',
-        },
-        {
-          title: 'Share a Mixed Box',
-          description: 'Malasadas are made for sharing. Grab a mixed box — a few original sugar plus a couple of filled flavors — so everyone can try a bite of each. Perfect for the beach, a picnic, or the hotel room.',
-        },
+        { title: 'Just you: one cream malasada, $4.95', description: 'This is our most ordered malasada. Take Custard if you cannot decide. Add a Latte ($6.35) and the total is $11.30.' },
+        { title: 'Two or three people: 3 cream, $14.25', description: 'Custard, Ube Cream and Coconut taste clearly different from each other. Ask at the counter about mixing flavors in a pack.' },
+        { title: 'Second choice: the ice cream sandwich, $8.95', description: 'A sugared malasada split open with a scoop of ice cream inside. Cookies & Cream is our most ordered flavor, then Ube and Coconut. The others are Vanilla, Strawberry, Chocolate, Matcha and Coffee. Toppings are $1.50 each. Eat it right away, before it melts.' },
+        { title: 'A group: 12 classic $45.00, or 12 cream $57.00', description: 'You can also take 6 of each: $22.50 plus $28.50 is $51.00. For a big order, call first so you know what is ready.' },
       ],
     },
     faq: {
-      title: 'Frequently Asked Questions About Malasadas in Waikiki',
+      title: 'Questions About Malasadas in Waikiki',
       items: [
         {
-          question: 'Where can I get the best malasadas in Waikiki?',
-          answer: 'Kona Coffee Donut? at 2142 Kalākaua Ave — about 5 minutes from Waikiki Beach — sells classic sugar malasadas for $3.95 and cream-filled malasadas for $4.95, plus 3-, 6- and 12-packs and the Malasada Ice Cream Sandwich ($8.95). It is open 7 AM to 9 PM daily, later than most Waikiki bakeries. With any malasada, freshness matters most.',
+          question: 'Where can I get malasadas near me in Waikiki?',
+          answer: 'Kona Coffee Donut? sells malasadas at 2142 Kalākaua Ave, about a 5-minute walk from Waikīkī Beach. We are open 7 AM to 9 PM every day.',
+        },
+        {
+          question: 'How much is a malasada in Waikiki?',
+          answer: 'With us, a classic is $3.95 and a cream is $4.95. Classic packs are $11.25 for 3, $22.50 for 6 and $45.00 for 12. Cream packs are $14.25 for 3, $28.50 for 6 and $57.00 for 12. Prices checked December 25, 2026.',
+        },
+        {
+          question: 'What are the famous malasadas in Honolulu?',
+          answer: "Leonard's Bakery, which opened in 1952, is known for popularizing the malasada in Hawaiʻi. The shop is at 933 Kapahulu Ave, and its website lists hours of 5:30 AM to 7 PM daily. We are a different shop, on Kalākaua Avenue in Waikīkī.",
+        },
+        {
+          question: 'Which malasadas are the best in Waikiki?',
+          answer: 'We sell them, so we are not the ones to rank them. A useful test at any shop is to buy one that was fried recently and eat it warm. At our counter, start with a cream malasada for a filling or an Original for the dough.',
+        },
+        {
+          question: 'What fillings do your malasadas come in?',
+          answer: 'Six: Custard, Ube Cream, Nutella, Macadamia Nut, Coconut and Red Bean. Each is $4.95. Original, Cinnamon and Ube are classics with no filling, at $3.95.',
+        },
+        {
+          question: 'Do you have haupia malasadas?',
+          answer: 'Haupia is not on our menu. Our closest flavor is the Coconut cream malasada, $4.95.',
+        },
+        {
+          question: 'Can I get a hot malasada?',
+          answer: 'Ask at the counter which ones were fried last. How warm yours is depends on when you walk in. Eat it right away, because it cools quickly.',
+        },
+        {
+          question: 'Can I buy malasadas at night in Waikiki?',
+          answer: 'Yes, until 9 PM, every day. Come earlier in the evening if you want one certain flavor.',
         },
         {
           question: 'What is a malasada?',
-          answer: 'A malasada is a Portuguese-Hawaiian fried donut: a ball of light yeast dough fried until golden and rolled in sugar. Unlike a classic ring donut, it has no hole and is often filled with custard, haupia (coconut), or chocolate. It was brought to Hawaii by Portuguese immigrants in the 1800s and is now a beloved island staple.',
-        },
-        {
-          question: 'Are malasadas filled?',
-          answer: 'They can be both. The original malasada is plain dough rolled in sugar with no filling. Many shops also offer filled malasadas with custard, haupia (coconut), chocolate, or seasonal fruit and lilikoi (passion fruit). If you are new to malasadas, try an original sugar first, then a filled one.',
-        },
-        {
-          question: 'How much is a malasada?',
-          answer: 'At Kona Coffee Donut? in Waikiki, a classic sugar malasada is $3.95 and a cream-filled malasada is $4.95. Classic boxes are $11.25 for 3, $22.50 for 6 and $45.00 for a dozen; cream-filled boxes are $14.25 for 3, $28.50 for 6 and $57.00 for 12 (prices checked October 2026).',
-        },
-        {
-          question: 'What pairs well with malasadas?',
-          answer: 'Coffee is the classic pairing. A warm, sugar-rolled malasada with a cup of smooth, low-acid 100% Kona coffee is one of the great Hawaii combinations — the coffee balances the sweetness perfectly. At Kona Coffee Donut? you can order both together.',
+          answer: 'A round Portuguese donut with no hole, made from yeast dough, fried and rolled in sugar. Plantation workers from Madeira and the Azores brought it to Hawaiʻi. In Hawaiʻi, the Tuesday before Lent is called Malasada Day.',
         },
       ],
     },
     cta: {
-      title: 'Try a Fresh Malasada in Waikiki',
-      text: 'Visit Kona Coffee Donut? at 2142 Kalakaua Ave for a fresh, warm malasada paired with 100% Kona coffee — about 5 minutes from Waikiki Beach.',
+      title: 'Come In for a Malasada',
+      text: '2142 Kalākaua Ave, open 7 AM to 9 PM every day. Classic $3.95, cream $4.95.',
       menuButton: 'View Malasada Menu',
       directionsButton: 'Get Directions',
     },
     breadcrumbs: {
       home: 'Home',
       blog: 'Blog',
-      current: 'Best Malasadas in Waikiki',
+      current: 'Malasadas in Waikiki',
     },
   },
   ja: {
     hero: {
-      title: 'ワイキキで美味しいマラサダ',
-      subtitle: '揚げたて・砂糖がけのポルトガル系ハワイドーナツを探して（2026年版）',
-      updated: '2026年10月更新',
-      readTime: '7分で読める',
+      title: 'ワイキキのマラサダ：買える場所とおすすめの頼み方',
+      subtitle: 'クラシック$3.95、クリーム入り$4.95。ワイキキビーチから徒歩約5分',
+      updated: '2026年12月更新',
+      readTime: '5分で読める',
     },
     definition: {
-      title: '最高のマラサダの条件とは？',
-      text: '<strong>マラサダ</strong>は<strong>ポルトガル発祥のハワイ風揚げドーナツ</strong>。軽い発酵生地を黄金色に揚げ、砂糖をまぶしたものです。リング型の普通のドーナツと違い、マラサダには<strong>穴がなく</strong>、カスタード、ハウピア（ココナッツ）、チョコレートなどを<strong>詰めた</strong>ものも人気です。最高のマラサダにはいくつか共通点があります。<strong>揚げたてで温かい</strong>こと、中が<strong>軽くふわふわ</strong>（脂っこくない）であること、そして砂糖が均一にまぶされていること。ワイキキはマラサダを楽しむのに最高の場所のひとつで、<strong>Kona Coffee Donut?</strong>ではワイキキビーチから約5分の距離で、揚げたてマラサダと100%コナコーヒーを味わえます。',
+      title: 'ワイキキで歩いて行けるマラサダの店は？',
+      text: 'マラサダは、<strong>カラカウア通り2142番地のKona Coffee Donut?</strong>で買えます。ワイキキビーチから徒歩約5分、<strong>毎日7時から21時まで</strong>営業しています。クラシックは1個<strong>$3.95</strong>、クリーム入りは1個<strong>$4.95</strong>。どちらも3個、6個、12個のセットがあります。温かいものが食べたいときは、いちばん新しく揚がったのはどれかをカウンターで聞いて、すぐに食べてください。',
     },
     history: {
-      title: 'マラサダの歴史',
-      subtitle: 'マデイラ島・アゾレス諸島からハワイの定番へ',
-      p1: 'マラサダがハワイに伝わったのは<strong>1800年代、ポルトガル移民</strong>によってでした。多くはマデイラ島やアゾレス諸島の出身で、ハワイのサトウキビ農園で働くためにやって来ました。彼らは故郷のレシピ「マッサ・ソバーダ」（柔らかくリッチな揚げ生地に砂糖をまぶしたもの）を持ち込み、それはすぐに島の食卓に根付きました。',
-      p2: '伝統的にマラサダは、四旬節前日の<strong>「告解の火曜日（ファットチューズデー）」</strong>に作られていました。断食期間が始まる前に、家にあるバター・砂糖・卵を使い切るためです。ハワイではこの習慣が<strong>「マラサダデー」</strong>となり、今でもこの日にはベーカリーに長い行列ができます。',
-      p3: '世代を重ねるうちに、マラサダは年に一度のごちそうから<strong>ハワイの日常の定番</strong>へと変わっていきました。地元のベーカリーやドーナツ店がその名を広め、今では温かく砂糖をまぶしたマラサダは、シェイブアイスやモチドーナツと並ぶ島で最も愛されるスイーツのひとつです。',
-      p4: 'では、買うときに何を見ればよいのでしょうか？良いマラサダは<strong>注文を受けてから揚げる、または明らかに揚げたて</strong>で、まだ温かく、黄金色（黒ずんでおらず脂っこくない）で、噛むと軽くふわっとし、砂糖が均一にまぶされています。美味しいコーヒーと合わせられれば、なお最高です。',
+      title: 'クラシックとクリーム入り、どちらにする？',
+      subtitle: '注文の前に決めるのはこれだけ',
+      p1: '<strong>クラシック $3.95。</strong>穴のない丸いイースト生地を揚げたもので、中身は入っていません。Original（砂糖）、Cinnamon（シナモン）、Ube（ウベ）の3種類です。生地の味を楽しみたい方に。',
+      p2: '<strong>クリーム入り $4.95。</strong>丸いマラサダの中にフィリングが入っています。カスタード、ウベクリーム、ヌテラ、マカダミアナッツ、ココナッツ、あずきの6種類です。',
+      p3: '当店でいちばん注文が多いマラサダは、クリーム入りの1個売りです。次がクラシックの1個売り。初めてで二人で分けるなら、1個ずつ買って$8.90です。',
+      p4: 'ウベは両方にあります。<strong>Ube</strong>は中身なしのクラシック、<strong>Ube Cream</strong>はクリーム入りです。注文のときにどちらか伝えてください。',
     },
     comparison: {
-      title: '最高のマラサダの条件',
-      subtitle: 'かんたん品質チェックリスト',
-      intro: 'マラサダはどれも同じではありません。素晴らしい一品と、印象に残らない一品を分けるポイントはこちら。どこで立ち寄るか迷ったときの参考にどうぞ：',
+      title: 'マラサダの値段：1個・3個・6個・12個',
+      subtitle: '2026年12月25日時点のレジ価格',
+      intro: '3個セットから1個あたりの値段が下がります。6個でも12個でも1個あたりは同じなので、食べきれる数だけで大丈夫です。',
       headers: {
-        feature: 'チェックポイント',
-        bingsu: '最高',
-        shavedIce: 'まあまあ',
-        kakigori: '避けたい',
+        feature: '個数',
+        bingsu: 'クラシック',
+        shavedIce: 'クリーム入り',
+        kakigori: '1個あたり',
       },
       rows: [
-        {
-          feature: '揚げたて感',
-          bingsu: '注文後に揚げ、温かく提供',
-          shavedIce: '少し前に揚げて置いてある',
-          kakigori: '冷たくて密',
-        },
-        {
-          feature: '食感',
-          bingsu: '中が軽くふわふわ',
-          shavedIce: 'やや生地っぽいが許容範囲',
-          kakigori: '重い、または脂っこい',
-        },
-        {
-          feature: '砂糖',
-          bingsu: '均一でたっぷり',
-          shavedIce: '少なめ・ムラあり',
-          kakigori: '湿気て溶けている',
-        },
-        {
-          feature: 'フィリング',
-          bingsu: 'ハウピア／カスタードあり',
-          shavedIce: 'プレーン（砂糖）のみ',
-          kakigori: '新鮮な選択肢なし',
-        },
-        {
-          feature: 'ペアリング',
-          bingsu: '100%コナコーヒーと',
-          shavedIce: '普通のドリップコーヒー',
-          kakigori: 'ドリンクなし',
-        },
-        {
-          feature: '結論',
-          bingsu: 'その場で温かいうちに',
-          shavedIce: '急ぎのときには十分',
-          kakigori: '揚げたてを待つ価値あり',
-        },
+        { feature: '1個', bingsu: '$3.95', shavedIce: '$4.95', kakigori: 'クラシック$3.95、クリーム$4.95' },
+        { feature: '3個', bingsu: '$11.25', shavedIce: '$14.25', kakigori: 'クラシック$3.75、クリーム$4.75' },
+        { feature: '6個', bingsu: '$22.50', shavedIce: '$28.50', kakigori: 'クラシック$3.75、クリーム$4.75' },
+        { feature: '12個', bingsu: '$45.00', shavedIce: '$57.00', kakigori: 'クラシック$3.75、クリーム$4.75' },
       ],
-      note: '最も大切なのは揚げたてかどうか。揚げて数分の温かいマラサダは、冷めたものに毎回勝ります。だからこそ、ワイキキで揚げたてを手に入れるのが正解なのです。',
+      note: 'マラサダ・アイスクリームサンドは別メニューで、1個$8.95、8種類です。',
     },
     types: {
-      title: '試したいマラサダのフレーバー＆フィリング',
-      subtitle: '定番の砂糖からハウピアまで',
+      title: '当店のマラサダ全9種類',
+      subtitle: 'クリーム入り6種類とクラシック3種類',
       items: [
-        {
-          name: 'オリジナル（砂糖）',
-          korean: '定番',
-          description: 'すべての原点。揚げたてのプレーンなマラサダにグラニュー糖をまぶしたもの。フィリングなし、ごまかしなし。温かくふわふわの生地とパリッと甘いコーティングだけ。ひとつだけ試すならこれ。店がきちんと揚げているかを試す最高の一品です。',
-          icon: '🍩',
-        },
-        {
-          name: 'カスタード入り',
-          korean: '濃厚＆クリーミー',
-          description: 'なめらかなバニラカスタードを詰めた定番マラサダ。温かい生地と冷たくクリーミーな中身のコントラストが絶妙で、フィリング系で一番人気なのも納得。甘さを引き締める濃いコーヒーとよく合います。',
-          icon: '🍮',
-        },
-        {
-          name: 'ハウピア（ココナッツ）',
-          korean: '島の人気者',
-          description: 'なめらかなハワイのココナッツプリン「ハウピア」入り。フィリングの中で最も「ローカル」で、島らしい味を求めるなら必食。軽やかで香り高く、甘すぎません。',
-          icon: '🥥',
-        },
-        {
-          name: 'チョコレート',
-          korean: 'みんな大好き',
-          description: '濃厚なチョコレートまたはチョコクリームを詰めたマラサダ。子どもに大人気で、甘いもの好きなら間違いなし。良質なコナコーヒーのチョコレートのような風味とも特に相性抜群です。',
-          icon: '🍫',
-        },
-        {
-          name: 'リヒン＆季節限定',
-          korean: '限定／お楽しみ',
-          description: 'リヒンムイシュガー（甘酸っぱくしょっぱいローカルの人気者）から、季節のフルーツやリリコイ（パッションフルーツ）入りまで。本土では味わえないものを楽しめる、入れ替わりのフレーバー。その日の揚げたてを聞いてみて。',
-          icon: '🌺',
-        },
+        { name: 'カスタード', korean: 'クリーム入り $4.95', description: 'カスタードクリーム入り。どれにするか迷ったら、まずこれを。', icon: '🍮' },
+        { name: 'ウベクリーム', korean: 'クリーム入り $4.95', description: '紫色のヤムイモ「ウベ」のクリーム。やさしい甘さで、少しナッツのような風味があります。', icon: '💜' },
+        { name: 'ヌテラ', korean: 'クリーム入り $4.95', description: 'チョコレートとヘーゼルナッツのスプレッド。チョコ好きの方に。', icon: '🍫' },
+        { name: 'マカダミアナッツ', korean: 'クリーム入り $4.95', description: 'マカダミアナッツのフィリング。チョコよりナッツ派の方に。', icon: '🌰' },
+        { name: 'ココナッツ', korean: 'クリーム入り $4.95', description: 'ココナッツのフィリング。ハワイのココナッツプリン「ハウピア」を探している方には、当店ではこれがいちばん近い味です。', icon: '🥥' },
+        { name: 'あずき（Red Bean）', korean: 'クリーム入り $4.95', description: '甘いあずき入り。あんパンが好きな方になじみのある味です。', icon: '🫘' },
+        { name: 'オリジナル', korean: 'クラシック $3.95', description: '生地に砂糖をまぶしただけ。中身はありません。', icon: '🍩' },
+        { name: 'シナモン', korean: 'クラシック $3.95', description: 'シナモン風味のクラシック。中身はありません。ブラックコーヒーに合います。', icon: '🤎' },
+        { name: 'ウベ', korean: 'クラシック $3.95', description: 'クラシックのウベ味。中身はありません。', icon: '🍠' },
       ],
     },
     whyHawaii: {
-      title: 'ワイキキでマラサダを食べるべき理由',
+      title: 'マラサダは何時がいちばん揚げたて？',
       points: [
-        {
-          title: 'ハワイの定番を本場で',
-          description: 'マラサダはポルトガルにルーツを持つハワイの名物。有名になったこの島で食べることも体験の一部です。ワイキキならその名物に手軽に出会え、長距離ドライブも不要です。',
-        },
-        {
-          title: '温かい揚げたてが一番',
-          description: 'マラサダは揚げて数分が最高。中がまだ温かくふわふわで、砂糖がパリッとしています。何時間も置かれた箱を買うより、近くで揚げたてを手に入れるのが断然おすすめです。',
-        },
-        {
-          title: '100%コナコーヒーと完璧',
-          description: '温かく甘いマラサダと100%コナコーヒーは、島の最高の組み合わせのひとつ。なめらかで低酸味の豊かなコーヒーが甘さを完璧に引き締めます。コナコーヒーはまさにこのハワイで育てられています。',
-        },
-        {
-          title: 'ワイキキビーチから約5分',
-          description: '特別な計画は不要。揚げたてマラサダはビーチから歩いてすぐ、または短い移動で手に入ります。気軽に買えてシェアもしやすく、ビーチへの行き帰りに箱で買うのにぴったりのお土産です。',
-        },
+        { title: '時刻より、揚げてからの時間', description: 'マラサダは揚げて間もない、中が温かいうちがおいしいです。「この時間なら必ず揚げたて」とはお約束できないので、いちばん新しく揚がったものを聞いてください。' },
+        { title: '朝ごはんなら7時から', description: '開店は7時です。ビーチの前にコーヒーと一緒にどうぞ。クラシック1個とKona Coffee（$7.00）で$10.95です。' },
+        { title: '午後ならビーチの帰りに', description: '砂浜から歩いて約5分です。暑い日は、マラサダ・アイスクリームサンドがちょうどいい時間です。' },
+        { title: '夜のデザートなら21時までに', description: '閉店は21時です。食べたい味が決まっているなら早めの時間に来るか、(808) 260-1835に電話して残りを確認してください。' },
       ],
     },
     whereToGet: {
-      title: 'ワイキキで揚げたてマラサダを食べるなら',
-      intro: 'ワイキキで揚げたての温かいマラサダが食べたいなら、Kona Coffee Donut? が気軽な一軒です。',
+      title: 'お店の場所',
+      intro: 'ワイキキの大通り、カラカウア通りにあります。車は必要ありません。',
       shop: {
         name: 'Kona Coffee Donut?',
-        address: '2142 Kalakaua Ave, Honolulu, HI 96815',
-        description: 'ワイキキの中心、カラカウア通り沿いにあるKona Coffee Donut?は、揚げたてマラサダをモチドーナツや100%コナコーヒーとともに提供しています。ワイキキビーチから徒歩約5分なので、回り道せずに温かく砂糖をまぶしたマラサダと本物のハワイアンコーヒーを楽しめます。',
+        address: '2142 Kalākaua Ave, Honolulu, HI 96815',
+        description: 'カウンターで「クラシックかクリーム」「味」「個数」の順に伝えれば注文できます。モチドーナツやコーヒーもあるので、食べたいものが違う人同士でも一緒に寄れます。',
         highlights: [
-          '揚げたてマラサダ — オリジナル（砂糖）とフィリング入り',
-          'なめらかな100%コナコーヒーとペアリング',
-          'ワイキキビーチから約5分',
-          '毎日7時〜21時営業 — いつでもおやつに最適',
+          '毎日7時〜21時営業',
+          'ワイキキビーチから徒歩約5分',
+          'マラサダは全9種類（クラシック3、クリーム入り6）',
+          '電話：(808) 260-1835',
         ],
       },
       cta: 'マラサダメニューを見る',
     },
     howToEat: {
-      title: 'マラサダの楽しみ方',
-      subtitle: '一口ごとに最高を味わうコツ',
+      title: 'おすすめの頼み方',
+      subtitle: '人数別に4つ',
       tips: [
-        {
-          title: '温かいうちに、その日のうちに',
-          description: 'マラサダは揚げて数分が最高。中がまだ温かくふわふわなうちに。買ったその日のうちに、できればその場で食べましょう。温かいマラサダと冷めたものは、ほとんど別のデザートです。',
-        },
-        {
-          title: 'コナコーヒーと一緒に',
-          description: '砂糖をまぶしたマラサダの甘さはコーヒーのためにあるよう。なめらかで低酸味の100%コナコーヒーが最高の相棒です。一緒に注文して、ひと口とひと口の合間に交互に味わって。',
-        },
-        {
-          title: 'フィリング入りも試して',
-          description: 'プレーンしか食べたことがないなら、ぜひ冒険を。ハウピア（ココナッツ）やカスタード入りは、冷たくクリーミーな中身が温かい生地と見事なコントラストに。新しい味を手軽に楽しめます。',
-        },
-        {
-          title: 'ミックスボックスでシェア',
-          description: 'マラサダはシェアにぴったり。オリジナル（砂糖）にフィリング入りを数個加えたミックスボックスなら、みんなでひと口ずつ楽しめます。ビーチやピクニック、ホテルの部屋にも最適です。',
-        },
+        { title: '一人なら：クリーム入り1個 $4.95', description: '当店でいちばん注文が多いマラサダです。迷ったらカスタードを。ラテ（$6.35）を付けて合計$11.30です。' },
+        { title: '2〜3人なら：クリーム入り3個 $14.25', description: 'カスタード、ウベクリーム、ココナッツは味の違いがはっきりしています。セットの中で味を混ぜたいときは、カウンターで聞いてください。' },
+        { title: '次に試すなら：アイスクリームサンド $8.95', description: '砂糖をまぶしたマラサダを開いて、アイスを1スクープはさみます。いちばん注文が多いのはクッキー＆クリーム、次がウベとココナッツ。ほかにバニラ、ストロベリー、チョコレート、抹茶、コーヒーがあります。トッピングは1種類$1.50。溶けるのですぐに食べてください。' },
+        { title: '大人数なら：12個でクラシック$45.00、クリーム$57.00', description: '6個ずつにすると$22.50と$28.50で合計$51.00です。数が多いときは、先に電話で在庫を確認すると確実です。' },
       ],
     },
     faq: {
-      title: 'ワイキキのマラサダに関するよくある質問',
+      title: 'ワイキキのマラサダ よくある質問',
       items: [
         {
-          question: 'ワイキキで美味しいマラサダはどこで食べられますか？',
-          answer: 'ワイキキで揚げたての温かいマラサダなら、カラカウア通り沿いのKona Coffee Donut?が気軽な一軒です。ワイキキビーチから約5分。オリジナル（砂糖）とフィリング入りのマラサダを、モチドーナツや100%コナコーヒーとともに提供しています。マラサダで最も大切なのは揚げたてかどうかなので、揚げたてで温かいものを選びましょう。',
+          question: 'ワイキキでマラサダはどこで買えますか？',
+          answer: 'カラカウア通り2142番地のKona Coffee Donut?で買えます。ワイキキビーチから徒歩約5分、毎日7時から21時まで営業しています。',
+        },
+        {
+          question: 'ワイキキでおすすめのマラサダは？',
+          answer: '当店なら、いちばん注文の多いクリーム入り（$4.95）です。初めてならカスタード、生地の味を楽しみたいならオリジナル（$3.95）をどうぞ。どの店でも、揚げて間もないものを温かいうちに食べるのがおすすめです。',
+        },
+        {
+          question: 'マラサダの値段はいくらですか？',
+          answer: '当店ではクラシックが1個$3.95、クリーム入りが1個$4.95です。クラシックは3個$11.25、6個$22.50、12個$45.00。クリーム入りは3個$14.25、6個$28.50、12個$57.00。2026年12月25日時点の価格です。',
+        },
+        {
+          question: 'ホノルルで有名なマラサダの店は？',
+          answer: 'レナーズ・ベーカリー（Leonard\'s Bakery）です。1952年に開店し、ハワイにマラサダを広めた店として知られています。場所は933 Kapahulu Ave、公式サイトの営業時間は毎日5時30分から19時です。当店はワイキキのカラカウア通りにある別の店です。',
+        },
+        {
+          question: 'クリーム入りにはどんな味がありますか？',
+          answer: 'カスタード、ウベクリーム、ヌテラ、マカダミアナッツ、ココナッツ、あずきの6種類で、各$4.95です。オリジナル、シナモン、ウベは中身なしのクラシックで、各$3.95です。',
+        },
+        {
+          question: 'ハウピアのマラサダはありますか？',
+          answer: 'ハウピアは当店のメニューにありません。近い味はココナッツのクリーム入り（$4.95）です。',
+        },
+        {
+          question: '温かいマラサダは食べられますか？',
+          answer: 'いちばん新しく揚がったものをカウンターで聞いてください。温かさは来店のタイミングによって変わります。冷めやすいので、買ったらすぐに食べてください。',
+        },
+        {
+          question: '夜でも買えますか？',
+          answer: 'はい、毎日21時まで営業しています。食べたい味が決まっているなら、早めの時間がおすすめです。',
         },
         {
           question: 'マラサダとは何ですか？',
-          answer: 'マラサダはポルトガル発祥のハワイ風揚げドーナツ。軽い発酵生地を黄金色に揚げ、砂糖をまぶしたものです。リング型の普通のドーナツと違い穴がなく、カスタード、ハウピア（ココナッツ）、チョコレートなどを詰めたものも多くあります。1800年代にポルトガル移民によってハワイに伝わり、今では愛される島の定番です。',
-        },
-        {
-          question: 'マラサダには中身が入っていますか？',
-          answer: '両方あります。オリジナルのマラサダは中身なしで、砂糖をまぶしたプレーン生地です。多くの店ではカスタード、ハウピア（ココナッツ）、チョコレート、季節のフルーツやリリコイ（パッションフルーツ）入りも用意しています。初めてなら、まずオリジナル（砂糖）、次にフィリング入りを試してみて。',
-        },
-        {
-          question: 'マラサダの値段はどのくらいですか？',
-          answer: 'Kona Coffee Donut?（ワイキキ）では、クラシック（砂糖）マラサダが1個$3.95、クリーム入りが$4.95。クラシックは3個$11.25・6個$22.50・12個$45.00、クリーム入りは3個$14.25・6個$28.50・12個$57.00です（2026年10月時点）。',
-        },
-        {
-          question: 'マラサダに合うものは？',
-          answer: 'コーヒーが定番の組み合わせ。温かく砂糖をまぶしたマラサダと、なめらかで低酸味の100%コナコーヒーは、ハワイの最高の組み合わせのひとつ。コーヒーが甘さを完璧に引き締めます。Kona Coffee Donut?なら両方を一緒に注文できます。',
+          answer: 'ポルトガル生まれの、穴のない丸い揚げドーナツです。イースト生地を揚げて砂糖をまぶします。マデイラ島やアゾレス諸島から農園で働くために来た人たちがハワイに伝えました。ハワイでは四旬節の前の火曜日を「マラサダデー」と呼びます。',
         },
       ],
     },
     cta: {
-      title: 'ワイキキで揚げたてマラサダを',
-      text: '2142 Kalakaua Ave のKona Coffee Donut?で、揚げたての温かいマラサダと100%コナコーヒーを。ワイキキビーチから約5分です。',
+      title: 'マラサダを食べに来てください',
+      text: '2142 Kalākaua Ave、毎日7時〜21時営業。クラシック$3.95、クリーム入り$4.95。',
       menuButton: 'マラサダメニューを見る',
       directionsButton: '道順を見る',
     },
     breadcrumbs: {
       home: 'ホーム',
       blog: 'ブログ',
-      current: 'ワイキキで美味しいマラサダ',
+      current: 'ワイキキのマラサダ',
     },
   },
   ko: {
     hero: {
-      title: '와이키키 말라사다 맛집',
-      subtitle: '갓 튀긴 설탕 코팅 포르투갈식 하와이 도넛을 찾아서 (2026)',
-      updated: '2026년 10월 업데이트',
-      readTime: '7분 소요',
+      title: '와이키키 말라사다: 파는 곳, 가격, 추천 메뉴',
+      subtitle: '클래식 $3.95, 크림 $4.95. 와이키키 비치에서 걸어서 약 5분',
+      updated: '2026년 12월 업데이트',
+      readTime: '5분 소요',
     },
     definition: {
-      title: '최고의 말라사다란?',
-      text: '<strong>말라사다(Malasada)</strong>는 <strong>포르투갈에서 건너온 하와이식 튀김 도넛</strong>입니다. 가벼운 발효 반죽을 황금빛으로 튀긴 뒤 설탕에 굴려 만들죠. 가운데 구멍이 뚫린 일반 도넛과 달리 말라사다는 <strong>구멍이 없고</strong>, 커스터드·하우피아(코코넛)·초콜릿 등을 <strong>속으로 채운</strong> 종류도 인기입니다. 최고의 말라사다에는 공통점이 있습니다. <strong>갓 튀겨 따뜻하게</strong> 나오고, 속이 <strong>가볍고 폭신</strong>하며(전혀 느끼하지 않고), 설탕이 고르게 입혀져 있다는 것. 와이키키는 말라사다를 즐기기 가장 좋은 곳 중 하나이며, <strong>Kona Coffee Donut?</strong>에서는 와이키키 비치에서 약 5분 거리에서 갓 튀긴 말라사다와 100% 코나 커피를 함께 맛볼 수 있습니다.',
+      title: '와이키키에서 걸어가서 살 수 있는 말라사다는?',
+      text: '말라사다는 <strong>칼라카우아 애비뉴 2142번지 Kona Coffee Donut?</strong>에서 살 수 있습니다. 와이키키 비치에서 걸어서 약 5분이고, <strong>매일 오전 7시부터 밤 9시까지</strong> 엽니다. 클래식은 1개 <strong>$3.95</strong>, 크림은 1개 <strong>$4.95</strong>입니다. 둘 다 3개, 6개, 12개 묶음이 있습니다. 따뜻한 걸 원하시면 카운터에서 가장 최근에 튀긴 게 무엇인지 물어보고 바로 드세요.',
     },
     history: {
-      title: '말라사다의 짧은 역사',
-      subtitle: '마데이라·아조레스 제도에서 하와이의 아이콘으로',
-      p1: '말라사다는 <strong>1800년대 포르투갈 이민자들</strong>과 함께 하와이에 전해졌습니다. 그들 중 다수는 마데이라 섬과 아조레스 제도 출신으로, 하와이의 사탕수수 농장에서 일하기 위해 건너왔습니다. 이들은 고향의 조리법 "마사 소바다(massa sovada)" — 부드럽고 풍미 가득한 튀김 반죽에 설탕을 입힌 것 — 를 가져왔고, 곧 섬의 식탁에 자리 잡았습니다.',
-      p2: '전통적으로 말라사다는 사순절 전날인 <strong>"참회의 화요일(팻 튜즈데이)"</strong>에 만들어졌습니다. 금식 기간이 시작되기 전, 집에 있는 버터·설탕·달걀을 다 쓰기 위해서였죠. 하와이에서는 이 풍습이 <strong>"말라사다 데이"</strong>가 되었고, 지금도 이날이면 베이커리마다 긴 줄이 늘어섭니다.',
-      p3: '여러 세대를 거치며 말라사다는 일 년에 한 번 먹는 별미에서 <strong>하와이의 일상 간식</strong>으로 자리 잡았습니다. 동네 베이커리와 도넛 가게들이 그 이름을 널리 알렸고, 오늘날 따뜻하게 설탕을 입힌 말라사다는 셰이브 아이스, 모찌 도넛과 더불어 섬에서 가장 사랑받는 디저트 중 하나입니다.',
-      p4: '그렇다면 살 때 무엇을 봐야 할까요? 좋은 말라사다는 <strong>주문 후 튀기거나 확실히 갓 튀긴 것</strong>으로, 아직 따뜻하고, 황금빛(거뭇하거나 기름지지 않음)이며, 한 입 베어 물면 가볍고 폭신하고, 설탕이 고르게 입혀져 있습니다. 좋은 커피와 곁들일 수 있다면 더할 나위 없죠.',
+      title: '클래식과 크림, 뭘 고를까?',
+      subtitle: '주문 전에 이것만 정하면 됩니다',
+      p1: '<strong>클래식 $3.95.</strong> 구멍 없이 둥근 발효 반죽을 튀긴 것으로 속이 없습니다. Original(설탕), Cinnamon(시나몬), Ube(우베) 세 가지입니다. 반죽 자체의 맛을 즐기고 싶을 때 고르세요.',
+      p2: '<strong>크림 $4.95.</strong> 둥근 말라사다 안에 속을 채운 것입니다. 커스터드, 우베 크림, 누텔라, 마카다미아, 코코넛, 팥 여섯 가지입니다.',
+      p3: '저희 매장에서 가장 많이 주문하시는 말라사다는 크림 1개입니다. 그다음이 클래식 1개입니다. 처음이고 둘이 나눠 드신다면 하나씩 사서 $8.90입니다.',
+      p4: '우베는 양쪽에 다 있습니다. <strong>Ube</strong>는 속이 없는 클래식이고, <strong>Ube Cream</strong>은 속을 채운 크림입니다. 주문할 때 어느 쪽인지 말씀해 주세요.',
     },
     comparison: {
-      title: '최고의 말라사다 조건',
-      subtitle: '간단 품질 체크리스트',
-      intro: '말라사다라고 다 같은 말라사다가 아닙니다. 훌륭한 한 개와 그저 그런 한 개를 가르는 기준은 다음과 같습니다. 어디에 들를지 고민될 때 참고하세요:',
+      title: '말라사다 가격: 1개, 3개, 6개, 12개',
+      subtitle: '2026년 12월 25일 매장 계산대 가격',
+      intro: '3개 묶음부터 개당 가격이 내려갑니다. 6개나 12개를 사도 개당 가격은 3개와 같으니, 드실 만큼만 사면 됩니다.',
       headers: {
-        feature: '체크 포인트',
-        bingsu: '최고',
-        shavedIce: '보통',
-        kakigori: '비추천',
+        feature: '개수',
+        bingsu: '클래식',
+        shavedIce: '크림',
+        kakigori: '개당 가격',
       },
       rows: [
-        {
-          feature: '갓 튀긴 정도',
-          bingsu: '주문 후 튀겨 따뜻하게',
-          shavedIce: '미리 튀겨 놓아둠',
-          kakigori: '차갑고 떡짐',
-        },
-        {
-          feature: '식감',
-          bingsu: '속이 가볍고 폭신',
-          shavedIce: '약간 반죽 같지만 괜찮음',
-          kakigori: '무겁거나 느끼함',
-        },
-        {
-          feature: '설탕',
-          bingsu: '고르고 넉넉한 코팅',
-          shavedIce: '부족하거나 듬성듬성',
-          kakigori: '눅눅하게 녹은 설탕',
-        },
-        {
-          feature: '속 재료',
-          bingsu: '하우피아／커스터드 선택 가능',
-          shavedIce: '플레인(설탕)만',
-          kakigori: '신선한 옵션 없음',
-        },
-        {
-          feature: '페어링',
-          bingsu: '100% 코나 커피와',
-          shavedIce: '일반 드립 커피',
-          kakigori: '음료 없음',
-        },
-        {
-          feature: '결론',
-          bingsu: '그 자리에서 따뜻할 때',
-          shavedIce: '급할 땐 괜찮음',
-          kakigori: '갓 튀긴 걸 기다릴 가치 있음',
-        },
+        { feature: '1개', bingsu: '$3.95', shavedIce: '$4.95', kakigori: '클래식 $3.95, 크림 $4.95' },
+        { feature: '3개', bingsu: '$11.25', shavedIce: '$14.25', kakigori: '클래식 $3.75, 크림 $4.75' },
+        { feature: '6개', bingsu: '$22.50', shavedIce: '$28.50', kakigori: '클래식 $3.75, 크림 $4.75' },
+        { feature: '12개', bingsu: '$45.00', shavedIce: '$57.00', kakigori: '클래식 $3.75, 크림 $4.75' },
       ],
-      note: '가장 중요한 단 하나의 요소는 갓 튀겼는가입니다. 튀긴 지 몇 분 된 따뜻한 말라사다는 식은 것을 언제나 이깁니다. 와이키키에서 갓 튀긴 걸 바로 맛보는 게 정답인 이유죠.',
+      note: '말라사다 아이스크림 샌드위치는 별도 메뉴로, 1개 $8.95에 8가지 맛입니다.',
     },
     types: {
-      title: '꼭 먹어봐야 할 말라사다 종류',
-      subtitle: '클래식 설탕부터 하우피아까지',
+      title: '매장 말라사다 9가지',
+      subtitle: '크림 6가지, 클래식 3가지',
       items: [
-        {
-          name: '오리지널 (설탕)',
-          korean: '기본 of 기본',
-          description: '모든 것의 시작. 갓 튀긴 플레인 말라사다에 그래뉴당을 굴려 입힌 것. 속 재료도, 숨길 것도 없습니다. 그저 따뜻하고 폭신한 반죽과 바삭하게 달콤한 코팅뿐. 딱 하나만 먹는다면 이걸로. 가게가 제대로 튀기는지 확인하는 최고의 시험대입니다.',
-          icon: '🍩',
-        },
-        {
-          name: '커스터드',
-          korean: '진하고 크리미',
-          description: '부드러운 바닐라 커스터드를 채운 클래식 말라사다. 따뜻한 반죽과 시원하고 크리미한 속의 대비가 환상적이라, 속 재료 중 가장 인기 있는 데는 이유가 있습니다. 단맛을 잡아주는 진한 커피와 잘 어울려요.',
-          icon: '🍮',
-        },
-        {
-          name: '하우피아 (코코넛)',
-          korean: '하와이 인기템',
-          description: '실키한 하와이식 코코넛 푸딩 "하우피아"를 채운 말라사다. 속 재료 중 가장 "로컬"하며, 하와이다운 맛을 원한다면 꼭 먹어봐야 합니다. 가볍고 향긋하며 너무 달지 않아요.',
-          icon: '🥥',
-        },
-        {
-          name: '초콜릿',
-          korean: '실패 없는 선택',
-          description: '진한 초콜릿이나 초코 크림을 채운 말라사다. 아이들이 가장 좋아하고, 단것을 좋아하는 사람이라면 무난한 정답. 좋은 코나 커피의 초콜릿 같은 향과 특히 잘 어울립니다.',
-          icon: '🍫',
-        },
-        {
-          name: '리힝 & 시즌 한정',
-          korean: '한정／재미',
-          description: '리힝무이 설탕(달고 짭짤하고 새콤한 로컬 인기템)부터 제철 과일과 릴리코이(패션프루트) 속까지. 본토에서는 맛볼 수 없는 걸 즐기는 재미가 있는, 수시로 바뀌는 플레이버. 그날 갓 튀긴 게 뭔지 물어보세요.',
-          icon: '🌺',
-        },
+        { name: '커스터드', korean: '크림 $4.95', description: '커스터드를 채웠습니다. 뭘 고를지 모르겠다면 이것부터 드세요.', icon: '🍮' },
+        { name: '우베 크림', korean: '크림 $4.95', description: '보라색 참마인 우베로 만든 크림입니다. 은은하게 달고 살짝 고소합니다.', icon: '💜' },
+        { name: '누텔라', korean: '크림 $4.95', description: '초콜릿 헤이즐넛 스프레드입니다. 초콜릿을 좋아하면 이걸로 고르세요.', icon: '🍫' },
+        { name: '마카다미아', korean: '크림 $4.95', description: '마카다미아 속을 채웠습니다. 초콜릿보다 견과류 맛을 좋아하면 이걸로 고르세요.', icon: '🌰' },
+        { name: '코코넛', korean: '크림 $4.95', description: '코코넛 속을 채웠습니다. 하와이식 코코넛 푸딩인 하우피아를 찾으셨다면, 저희 메뉴에서는 이 맛이 가장 가깝습니다.', icon: '🥥' },
+        { name: '팥 (Red Bean)', korean: '크림 $4.95', description: '달콤한 팥이 들어 있습니다. 단팥빵을 좋아하면 익숙한 맛입니다.', icon: '🫘' },
+        { name: '오리지널', korean: '클래식 $3.95', description: '반죽을 튀겨 설탕에 굴린 기본입니다. 속은 없습니다.', icon: '🍩' },
+        { name: '시나몬', korean: '클래식 $3.95', description: '시나몬 맛 클래식입니다. 속은 없습니다. 블랙커피와 잘 맞습니다.', icon: '🤎' },
+        { name: '우베', korean: '클래식 $3.95', description: '우베 맛 클래식입니다. 속은 없습니다.', icon: '🍠' },
       ],
     },
     whyHawaii: {
-      title: '와이키키에서 말라사다를 먹어야 하는 이유',
+      title: '말라사다는 몇 시에 가야 갓 튀긴 걸 먹을까?',
       points: [
-        {
-          title: '본고장에서 즐기는 하와이 아이콘',
-          description: '말라사다는 포르투갈에 뿌리를 둔 진정한 하와이 명물입니다. 유명해진 바로 이 섬에서 먹는 것 자체가 경험의 일부죠. 와이키키에서는 멀리 운전할 필요 없이 그 명물을 손쉽게 만날 수 있습니다.',
-        },
-        {
-          title: '갓 튀겨 따뜻할 때가 최고',
-          description: '말라사다는 튀긴 지 몇 분이 절정입니다. 속이 아직 따뜻하고 폭신하며 설탕이 바삭할 때죠. 몇 시간 놓여 있던 박스를 사는 것보다, 가까운 곳에서 갓 튀긴 걸 손에 넣는 편이 훨씬 낫습니다.',
-        },
-        {
-          title: '100% 코나 커피와 완벽한 궁합',
-          description: '따뜻하고 달콤한 말라사다와 100% 코나 커피 한 잔은 하와이 최고의 조합 중 하나입니다. 부드럽고 산미가 낮은 진한 커피가 단맛을 완벽하게 잡아주죠. 코나 커피는 바로 이곳 하와이에서 재배됩니다.',
-        },
-        {
-          title: '와이키키 비치에서 약 5분',
-          description: '특별히 일정을 잡을 필요도 없습니다. 갓 튀긴 말라사다는 해변에서 걸어서 잠깐, 혹은 짧은 거리에 있어요. 사기도 나누기도 쉬워, 해변을 오갈 때 박스로 사 가기 딱 좋은 간식입니다.',
-        },
+        { title: '시각보다 튀긴 뒤 지난 시간', description: '말라사다는 튀긴 지 얼마 안 돼 속이 따뜻할 때 가장 맛있습니다. 몇 시에 오면 갓 튀긴 게 있다고 약속드리지는 못하니, 가장 최근에 나온 걸 물어보세요.' },
+        { title: '아침이라면 오전 7시부터', description: '오전 7시에 엽니다. 해변에 가기 전에 커피와 함께 드세요. 클래식 1개와 Kona Coffee($7.00)를 더하면 $10.95입니다.' },
+        { title: '오후라면 해변에서 돌아올 때', description: '모래사장에서 걸어서 약 5분입니다. 더운 날에는 말라사다 아이스크림 샌드위치가 잘 어울리는 시간입니다.' },
+        { title: '저녁 디저트라면 밤 9시 전에', description: '밤 9시에 닫습니다. 꼭 먹고 싶은 맛이 있으면 조금 일찍 오시거나 (808) 260-1835로 전화해 남은 맛을 확인하세요.' },
       ],
     },
     whereToGet: {
-      title: '와이키키에서 갓 튀긴 말라사다 먹는 곳',
-      intro: '와이키키에서 갓 튀긴 따뜻한 말라사다가 당긴다면, Kona Coffee Donut?이 부담 없이 들르기 좋은 곳입니다.',
+      title: '찾아오는 길',
+      intro: '와이키키의 큰길인 칼라카우아 애비뉴에 있습니다. 차가 없어도 됩니다.',
       shop: {
         name: 'Kona Coffee Donut?',
-        address: '2142 Kalakaua Ave, Honolulu, HI 96815',
-        description: '와이키키 중심부 칼라카우아 애비뉴에 자리한 Kona Coffee Donut?은 갓 튀긴 말라사다를 모찌 도넛, 100% 코나 커피와 함께 선보입니다. 와이키키 비치에서 도보 약 5분 거리라, 돌아가지 않고도 따뜻하게 설탕을 입힌 말라사다와 진짜 하와이 커피 한 잔을 즐길 수 있습니다.',
+        address: '2142 Kalākaua Ave, Honolulu, HI 96815',
+        description: '카운터에서 클래식인지 크림인지, 무슨 맛인지, 몇 개인지 순서대로 말하면 됩니다. 모찌 도넛과 커피도 있어서 일행끼리 먹고 싶은 게 달라도 한 번에 해결됩니다.',
         highlights: [
-          '갓 튀긴 말라사다 — 오리지널(설탕)과 속 채운 옵션',
-          '부드러운 100% 코나 커피와 페어링',
-          '와이키키 비치에서 약 5분',
-          '매일 오전 7시–오후 9시 영업 — 언제든 간식으로 딱',
+          '매일 오전 7시~밤 9시',
+          '와이키키 비치에서 걸어서 약 5분',
+          '말라사다 9가지 (클래식 3, 크림 6)',
+          '전화: (808) 260-1835',
         ],
       },
       cta: '말라사다 메뉴 보기',
     },
     howToEat: {
-      title: '말라사다 맛있게 즐기는 법',
-      subtitle: '한 입 한 입을 제대로 즐기는 팁',
+      title: '이렇게 주문하세요',
+      subtitle: '인원별 추천 네 가지',
       tips: [
-        {
-          title: '따뜻할 때, 당일에',
-          description: '말라사다는 튀긴 지 몇 분, 속이 아직 따뜻하고 폭신할 때가 최고입니다. 산 당일에, 되도록 그 자리에서 드세요. 따뜻한 말라사다와 식은 말라사다는 거의 다른 디저트입니다.',
-        },
-        {
-          title: '코나 커피와 함께',
-          description: '설탕을 입힌 말라사다의 단맛은 커피를 위해 태어난 듯합니다. 부드럽고 산미 낮은 100% 코나 커피가 완벽한 짝꿍이죠. 함께 주문해서 한 입 베어 물고 한 모금 마셔가며 즐겨보세요.',
-        },
-        {
-          title: '속 채운 것도 도전',
-          description: '플레인만 먹어봤다면 시야를 넓혀보세요. 하우피아(코코넛)나 커스터드 말라사다는 시원하고 크리미한 속이 따뜻한 반죽과 멋진 대비를 이룹니다. 새로운 맛을 손쉽게 만나는 방법이에요.',
-        },
-        {
-          title: '믹스 박스로 나눠 먹기',
-          description: '말라사다는 나눠 먹기에 제격입니다. 오리지널(설탕)에 속 채운 몇 가지를 더한 믹스 박스를 골라, 다 같이 한 입씩 맛보세요. 해변, 피크닉, 호텔 방에서도 완벽합니다.',
-        },
+        { title: '혼자라면: 크림 1개 $4.95', description: '저희 매장에서 가장 많이 나가는 말라사다입니다. 고민되면 커스터드를 고르세요. 라떼($6.35)를 더하면 $11.30입니다.' },
+        { title: '두세 명이라면: 크림 3개 $14.25', description: '커스터드, 우베 크림, 코코넛은 맛이 서로 뚜렷하게 다릅니다. 한 묶음에 맛을 섞고 싶으면 카운터에 물어보세요.' },
+        { title: '다음으로 추천: 아이스크림 샌드위치 $8.95', description: '설탕 말라사다를 갈라 아이스크림 한 스쿱을 넣습니다. 가장 많이 찾는 맛은 쿠키앤크림이고, 그다음이 우베와 코코넛입니다. 바닐라, 딸기, 초콜릿, 말차, 커피도 있습니다. 토핑은 하나에 $1.50입니다. 금방 녹으니 바로 드세요.' },
+        { title: '여럿이라면: 12개 클래식 $45.00, 크림 $57.00', description: '6개씩 반반 사면 $22.50와 $28.50, 합쳐서 $51.00입니다. 많이 사실 때는 먼저 전화로 준비된 수량을 확인하세요.' },
       ],
     },
     faq: {
-      title: '와이키키 말라사다에 대해 자주 묻는 질문',
+      title: '와이키키 말라사다 자주 묻는 질문',
       items: [
         {
-          question: '와이키키에서 말라사다 맛집은 어디인가요?',
-          answer: '와이키키에서 갓 튀긴 따뜻한 말라사다라면, 칼라카우아 애비뉴의 Kona Coffee Donut?이 부담 없이 들르기 좋습니다. 와이키키 비치에서 약 5분 거리예요. 오리지널(설탕)과 속 채운 말라사다를 모찌 도넛, 100% 코나 커피와 함께 선보입니다. 말라사다에서 가장 중요한 건 갓 튀겼는가이니, 갓 튀겨 따뜻한 것을 고르세요.',
+          question: '와이키키에서 말라사다는 어디서 파나요?',
+          answer: '칼라카우아 애비뉴 2142번지 Kona Coffee Donut?에서 팝니다. 와이키키 비치에서 걸어서 약 5분이고, 매일 오전 7시부터 밤 9시까지 엽니다.',
+        },
+        {
+          question: '와이키키 말라사다 가격은 얼마인가요?',
+          answer: '저희 매장은 클래식 1개 $3.95, 크림 1개 $4.95입니다. 클래식은 3개 $11.25, 6개 $22.50, 12개 $45.00이고, 크림은 3개 $14.25, 6개 $28.50, 12개 $57.00입니다. 2026년 12월 25일 기준입니다.',
+        },
+        {
+          question: '호놀룰루에서 유명한 말라사다 가게는 어디인가요?',
+          answer: '레오나즈 베이커리(Leonard\'s Bakery)입니다. 1952년에 문을 열었고, 하와이에 말라사다를 널리 알린 가게로 유명합니다. 주소는 933 Kapahulu Ave이고, 공식 사이트에 적힌 영업시간은 매일 오전 5시 30분부터 오후 7시까지입니다. 저희는 와이키키 칼라카우아 애비뉴에 있는 다른 가게입니다.',
+        },
+        {
+          question: '와이키키에서 제일 맛있는 말라사다는 어디인가요?',
+          answer: '저희도 파는 입장이라 순위를 매기지는 않겠습니다. 어느 가게든 튀긴 지 얼마 안 된 걸 사서 따뜻할 때 드셔 보세요. 저희 매장에서는 속이 찬 걸 원하면 크림, 빵 맛을 보려면 오리지널부터 드시면 됩니다.',
+        },
+        {
+          question: '크림 말라사다는 무슨 맛이 있나요?',
+          answer: '커스터드, 우베 크림, 누텔라, 마카다미아, 코코넛, 팥 여섯 가지이고 각 $4.95입니다. 오리지널, 시나몬, 우베는 속이 없는 클래식으로 각 $3.95입니다.',
+        },
+        {
+          question: '하우피아 말라사다도 있나요?',
+          answer: '하우피아는 저희 메뉴에 없습니다. 가장 가까운 맛은 코코넛 크림 말라사다($4.95)입니다.',
+        },
+        {
+          question: '따뜻한 말라사다를 먹을 수 있나요?',
+          answer: '카운터에서 가장 최근에 튀긴 걸 물어보세요. 얼마나 따뜻한지는 오시는 때에 따라 다릅니다. 금방 식으니 사서 바로 드세요.',
+        },
+        {
+          question: '밤에도 살 수 있나요?',
+          answer: '네, 매일 밤 9시까지 엽니다. 원하는 맛이 있으면 조금 일찍 오세요.',
         },
         {
           question: '말라사다가 뭔가요?',
-          answer: '말라사다는 포르투갈식 하와이 튀김 도넛입니다. 가벼운 발효 반죽을 황금빛으로 튀긴 뒤 설탕에 굴린 것이죠. 가운데 구멍이 뚫린 일반 도넛과 달리 구멍이 없고, 커스터드·하우피아(코코넛)·초콜릿 등을 속으로 채운 경우가 많습니다. 1800년대 포르투갈 이민자들이 하와이에 전했고, 지금은 사랑받는 섬의 대표 간식입니다.',
-        },
-        {
-          question: '말라사다에는 속이 들어 있나요?',
-          answer: '둘 다 있습니다. 오리지널 말라사다는 속 없이 설탕을 입힌 플레인 반죽입니다. 많은 가게가 커스터드, 하우피아(코코넛), 초콜릿, 제철 과일과 릴리코이(패션프루트) 속을 넣은 말라사다도 함께 팝니다. 처음이라면 오리지널(설탕)을 먼저, 그다음 속 채운 것을 드셔보세요.',
-        },
-        {
-          question: '말라사다 가격은 얼마인가요?',
-          answer: 'Kona Coffee Donut?(와이키키)에서 클래식(설탕) 말라사다는 1개 $3.95, 크림 말라사다는 $4.95입니다. 클래식 3개 $11.25·6개 $22.50·12개 $45.00, 크림 3개 $14.25·6개 $28.50·12개 $57.00 (2026년 10월 기준).',
-        },
-        {
-          question: '말라사다에는 무엇이 잘 어울리나요?',
-          answer: '커피가 정석 궁합입니다. 따뜻하게 설탕을 입힌 말라사다와 부드럽고 산미 낮은 100% 코나 커피는 하와이 최고의 조합 중 하나로, 커피가 단맛을 완벽하게 잡아줍니다. Kona Coffee Donut?에서는 둘을 함께 주문할 수 있어요.',
+          answer: '구멍이 없는 둥근 포르투갈식 도넛입니다. 발효 반죽을 튀겨 설탕에 굴립니다. 마데이라와 아조레스 제도에서 농장 일을 하러 온 사람들이 하와이에 전했습니다. 하와이에서는 사순절 전 화요일을 말라사다 데이라고 부릅니다.',
         },
       ],
     },
     cta: {
-      title: '와이키키에서 갓 튀긴 말라사다를',
-      text: '2142 Kalakaua Ave의 Kona Coffee Donut?에서 갓 튀긴 따뜻한 말라사다와 100% 코나 커피를. 와이키키 비치에서 약 5분 거리입니다.',
+      title: '말라사다 드시러 오세요',
+      text: '2142 Kalākaua Ave, 매일 오전 7시~밤 9시. 클래식 $3.95, 크림 $4.95.',
       menuButton: '말라사다 메뉴 보기',
       directionsButton: '길찾기',
     },
     breadcrumbs: {
       home: '홈',
       blog: '블로그',
-      current: '와이키키 말라사다 맛집',
+      current: '와이키키 말라사다',
     },
   },
   zh: {
     hero: {
-      title: '威基基最好吃的马拉萨达',
-      subtitle: '寻找现炸、裹糖的葡萄牙夏威夷甜甜圈（2026）',
-      updated: '2026年10月更新',
-      readTime: '阅读约7分钟',
+      title: '威基基马拉萨达：哪里买、多少钱、怎么点',
+      subtitle: '经典款$3.95，奶油夹心$4.95，离威基基海滩步行约5分钟',
+      updated: '2026年12月更新',
+      readTime: '阅读约5分钟',
     },
     definition: {
-      title: '怎样才算最好的马拉萨达？',
-      text: '<strong>马拉萨达（Malasada）</strong>是一种<strong>源自葡萄牙的夏威夷油炸甜甜圈</strong>——把轻盈的发酵面团炸至金黄，再裹上砂糖。与中间有孔的经典甜甜圈不同，马拉萨达<strong>没有孔</strong>，而且常常<strong>夹有馅料</strong>，如卡仕达、haupia（椰子）或巧克力。最好的马拉萨达有几个共同点：<strong>现炸、趁热上桌</strong>，内里<strong>轻盈松软</strong>（绝不油腻），并裹上均匀的砂糖。威基基是品尝马拉萨达的最佳地点之一——在<strong>Kona Coffee Donut?</strong>，你可以在距威基基海滩约5分钟的地方，享用现炸马拉萨达搭配100%科纳咖啡。',
+      title: '在威基基，步行就能到的马拉萨达店在哪里？',
+      text: '在<strong>卡拉卡瓦大道2142号的Kona Coffee Donut?</strong>就能买到马拉萨达。这里离威基基海滩步行约5分钟，<strong>每天早上7点到晚上9点</strong>营业。经典款每个<strong>$3.95</strong>，奶油夹心每个<strong>$4.95</strong>，两种都有3个、6个和12个装。想吃热的，就在柜台问哪一款是最近刚炸好的，买了马上吃。',
     },
     history: {
-      title: '马拉萨达简史',
-      subtitle: '从马德拉、亚速尔群岛到夏威夷的标志',
-      p1: '马拉萨达随<strong>19世纪的葡萄牙移民</strong>来到夏威夷，他们中许多人来自马德拉岛和亚速尔群岛，前来夏威夷的甘蔗种植园工作。他们带来了家乡的配方"massa sovada"——柔软浓郁、裹满砂糖的油炸面团，很快便在岛上的厨房扎下了根。',
-      p2: '传统上，马拉萨达在四旬期前一天的<strong>"忏悔星期二（油腻星期二）"</strong>制作，目的是在斋戒季开始前用掉家里的黄油、糖和鸡蛋。在夏威夷，这一习俗演变成了<strong>"马拉萨达日"</strong>，时至今日，每逢这一天面包店门口都会排起长队。',
-      p3: '历经几代，马拉萨达从一年一次的应节美食，变成了<strong>夏威夷的日常主食</strong>。本地面包店和甜甜圈店让它声名远播，如今温热、裹糖的马拉萨达已是岛上最受喜爱的甜点之一——与刨冰、麻糬甜甜圈齐名。',
-      p4: '那么购买时该看什么？好的马拉萨达是<strong>现点现炸或明显新鲜</strong>的，依然温热，色泽金黄（不发黑也不油腻），咬下去轻盈松软，砂糖裹得均匀。如果还能配上一杯好咖啡，那就更完美了。',
+      title: '经典款还是奶油夹心？',
+      subtitle: '点单前只需要先决定这一件事',
+      p1: '<strong>经典款 $3.95。</strong>没有洞的圆形发酵面团，油炸而成，里面没有馅。共三种：Original（砂糖）、Cinnamon（肉桂）和Ube（紫山药）。想吃面团本身的味道就选它。',
+      p2: '<strong>奶油夹心 $4.95。</strong>圆形马拉萨达里面加了馅。共六种：卡仕达、紫山药奶油、Nutella、夏威夷果、椰子和红豆。',
+      p3: '本店点得最多的马拉萨达是单个奶油夹心，其次是单个经典款。第一次吃又是两个人分的话，各买一个，一共$8.90。',
+      p4: '两类里都有紫山药。<strong>Ube</strong>是没有馅的经典款，<strong>Ube Cream</strong>是有馅的奶油款。点单时请说清楚要哪一种。',
     },
     comparison: {
-      title: '最好的马拉萨达标准',
-      subtitle: '快速品质清单',
-      intro: '并非所有马拉萨达都一样。区分一个出色款和一个平庸款的，正是以下这些。在纠结去哪家时不妨参考：',
+      title: '马拉萨达价格：1个、3个、6个、12个',
+      subtitle: '2026年12月25日店内收银价格',
+      intro: '从3个装开始，单价就会便宜一些。6个装和12个装的单价与3个装相同，所以吃多少买多少就好。',
       headers: {
-        feature: '看什么',
-        bingsu: '最佳',
-        shavedIce: '一般',
-        kakigori: '略过',
+        feature: '数量',
+        bingsu: '经典款',
+        shavedIce: '奶油夹心',
+        kakigori: '单价',
       },
       rows: [
-        {
-          feature: '新鲜度',
-          bingsu: '现点现炸，趁热上桌',
-          shavedIce: '提前炸好，放着',
-          kakigori: '冰冷而扎实',
-        },
-        {
-          feature: '口感',
-          bingsu: '内里轻盈松软',
-          shavedIce: '略带面团感，尚可',
-          kakigori: '厚重或油腻',
-        },
-        {
-          feature: '砂糖',
-          bingsu: '均匀、足量的糖衣',
-          shavedIce: '偏少或不均',
-          kakigori: '受潮、糖已化开',
-        },
-        {
-          feature: '馅料',
-          bingsu: '有haupia／卡仕达可选',
-          shavedIce: '仅原味（砂糖）',
-          kakigori: '没有新鲜选项',
-        },
-        {
-          feature: '搭配',
-          bingsu: '配100%科纳咖啡',
-          shavedIce: '普通滴滤咖啡',
-          kakigori: '不提供饮品',
-        },
-        {
-          feature: '结论',
-          bingsu: '当场趁热吃',
-          shavedIce: '应急时尚可',
-          kakigori: '值得等一个现炸的',
-        },
+        { feature: '1个', bingsu: '$3.95', shavedIce: '$4.95', kakigori: '经典$3.95，奶油$4.95' },
+        { feature: '3个', bingsu: '$11.25', shavedIce: '$14.25', kakigori: '经典$3.75，奶油$4.75' },
+        { feature: '6个', bingsu: '$22.50', shavedIce: '$28.50', kakigori: '经典$3.75，奶油$4.75' },
+        { feature: '12个', bingsu: '$45.00', shavedIce: '$57.00', kakigori: '经典$3.75，奶油$4.75' },
       ],
-      note: '最关键的单一因素就是新鲜度。一个炸好几分钟、仍然温热的马拉萨达，每次都胜过冷掉的——这也正是在威基基现买现吃才是正解的原因。',
+      note: '马拉萨达冰淇淋三明治另外计价，每个$8.95，有8种口味。',
     },
     types: {
-      title: '值得一试的马拉萨达口味与馅料',
-      subtitle: '从经典砂糖到haupia及更多',
+      title: '本店全部9种马拉萨达',
+      subtitle: '6种奶油夹心，3种经典款',
       items: [
-        {
-          name: '原味（砂糖）',
-          korean: '经典款',
-          description: '开创一切的那一款——现炸的原味马拉萨达，裹上细砂糖。没有馅料，也无处藏拙：只有温热松软的面团和酥脆香甜的糖衣。如果只尝一种，就选它。它最能检验一家店是否炸得到位。',
-          icon: '🍩',
-        },
-        {
-          name: '卡仕达夹心',
-          korean: '浓郁香滑',
-          description: '注入顺滑香草卡仕达的经典马拉萨达。温热面团与冰凉香滑的内馅形成完美反差，作为最受欢迎的夹心口味自有道理。配一杯浓咖啡平衡甜度更佳。',
-          icon: '🍮',
-        },
-        {
-          name: 'Haupia（椰子）',
-          korean: '本地最爱',
-          description: '夹有haupia——丝滑的夏威夷椰子布丁。这是馅料中最"本地"的一款，想尝点岛屿风味绝不能错过。清爽、芳香，也不会太甜。',
-          icon: '🥥',
-        },
-        {
-          name: '巧克力',
-          korean: '人人喜爱',
-          description: '夹有浓郁巧克力或巧克力奶油的马拉萨达。孩子们的最爱，对爱吃甜的人也是稳妥之选。与优质科纳咖啡中的巧克力香气尤其相配。',
-          icon: '🍫',
-        },
-        {
-          name: 'Li Hing与季节限定',
-          korean: '限定／趣味',
-          description: '从li hing mui糖粉（甜咸酸兼具的本地最爱）到季节水果与lilikoi（百香果）馅，这些轮换口味是品尝本土吃不到之物的乐趣所在。问问当天现炸的是哪几款。',
-          icon: '🌺',
-        },
+        { name: '卡仕达', korean: '奶油夹心 $4.95', description: '里面是卡仕达酱。不知道选什么，就先选它。', icon: '🍮' },
+        { name: '紫山药奶油（Ube Cream）', korean: '奶油夹心 $4.95', description: '用紫山药（Ube）做成的奶油馅，甜味温和，带一点坚果香。', icon: '💜' },
+        { name: 'Nutella', korean: '奶油夹心 $4.95', description: '巧克力榛子酱。喜欢巧克力就选这个。', icon: '🍫' },
+        { name: '夏威夷果', korean: '奶油夹心 $4.95', description: '夏威夷果馅。比起巧克力更喜欢坚果味，就选这个。', icon: '🌰' },
+        { name: '椰子', korean: '奶油夹心 $4.95', description: '椰子馅。如果你想找haupia（夏威夷椰子布丁）口味，本店最接近的就是这一款。', icon: '🥥' },
+        { name: '红豆', korean: '奶油夹心 $4.95', description: '甜红豆馅，和豆沙包的味道相近。', icon: '🫘' },
+        { name: '原味', korean: '经典款 $3.95', description: '面团炸好后裹上砂糖，没有馅。', icon: '🍩' },
+        { name: '肉桂', korean: '经典款 $3.95', description: '肉桂味的经典款，没有馅，适合配黑咖啡。', icon: '🤎' },
+        { name: '紫山药（Ube）', korean: '经典款 $3.95', description: 'Ube味的经典款，没有馅。', icon: '🍠' },
       ],
     },
     whyHawaii: {
-      title: '为什么要在威基基吃马拉萨达',
+      title: '几点去能吃到最新鲜的马拉萨达？',
       points: [
-        {
-          title: '在发源地品尝夏威夷标志',
-          description: '马拉萨达是一款根植葡萄牙的地道夏威夷名物。在它成名的这片岛屿上品尝，本身就是体验的一部分。在威基基，这份名物触手可及，无需长途驾车。',
-        },
-        {
-          title: '趁热现炸最好吃',
-          description: '马拉萨达在出锅几分钟内最为绝佳，此时内里仍温热松软、糖衣酥脆。就近买一个现炸的，远胜过买一盒放了几个小时的。',
-        },
-        {
-          title: '与100%科纳咖啡绝配',
-          description: '一个温热香甜的马拉萨达配一杯100%科纳咖啡，是夏威夷的绝佳组合之一。咖啡顺滑、低酸而醇厚，恰好化解甜腻——而科纳咖啡正是在夏威夷本地种植的。',
-        },
-        {
-          title: '距威基基海滩约5分钟',
-          description: '无需特地安排行程。一个现炸的马拉萨达离沙滩只需步行片刻或一小段车程——好买、好分享，也是去海滩往返路上带一盒的完美甜点。',
-        },
+        { title: '关键是出锅多久，不是几点', description: '马拉萨达刚炸好不久、里面还温热时最好吃。我们无法保证某个固定时间一定有刚出锅的，到店问一下最近炸好的是哪些就好。' },
+        { title: '当早餐：早上7点起', description: '我们早上7点开门，适合去海滩前配咖啡吃。一个经典款加一杯Kona Coffee（$7.00），一共$10.95。' },
+        { title: '下午：从海滩回来时', description: '从沙滩走过来约5分钟。天热的时候，正适合来一个马拉萨达冰淇淋三明治。' },
+        { title: '当晚间甜点：晚上9点前', description: '我们晚上9点关门。如果有特别想吃的口味，请早一点来，或打电话到(808) 260-1835问还剩哪些。' },
       ],
     },
     whereToGet: {
-      title: '在威基基哪里能吃到现炸马拉萨达',
-      intro: '在威基基想来一个现炸温热的马拉萨达？Kona Coffee Donut? 是个轻松顺路的选择。',
+      title: '怎么找到我们',
+      intro: '我们在威基基的主街卡拉卡瓦大道上，不用开车。',
       shop: {
         name: 'Kona Coffee Donut?',
-        address: '2142 Kalakaua Ave, Honolulu, HI 96815',
-        description: '坐落于威基基核心地段的卡拉卡瓦大道，Kona Coffee Donut? 供应现炸马拉萨达，以及麻糬甜甜圈和100%科纳咖啡。距威基基海滩步行约5分钟，让你无需绕路，就能享用温热、裹糖的马拉萨达和一杯真正的夏威夷咖啡。',
+        address: '2142 Kalākaua Ave, Honolulu, HI 96815',
+        description: '在柜台依次说明：经典款还是奶油夹心、什么口味、要几个。店里还有麻糬甜甜圈和咖啡，同行的人想吃不同的东西也能一次买齐。',
         highlights: [
-          '现炸马拉萨达——原味（砂糖）及多种夹心可选',
-          '搭配顺滑的100%科纳咖啡',
-          '距威基基海滩约5分钟',
-          '每天上午7点–晚上9点营业——随时都是好时机',
+          '每天早上7点至晚上9点营业',
+          '离威基基海滩步行约5分钟',
+          '9种马拉萨达（经典款3种，奶油夹心6种）',
+          '电话：(808) 260-1835',
         ],
       },
       cta: '查看马拉萨达菜单',
     },
     howToEat: {
-      title: '如何享用马拉萨达',
-      subtitle: '把每一口吃到极致',
+      title: '点单建议',
+      subtitle: '按人数的四种点法',
       tips: [
-        {
-          title: '趁热吃，当天吃',
-          description: '马拉萨达在出锅几分钟内、内里仍温热松软时最好吃。尽量在购买当天食用，最好当场就吃。温热的与冷掉的，几乎是两种不同的甜点。',
-        },
-        {
-          title: '配一杯科纳咖啡',
-          description: '裹糖马拉萨达的甜，天生为咖啡而备。一杯顺滑、低酸的100%科纳咖啡是绝佳搭档——一起点，交替着咬一口、抿一口。',
-        },
-        {
-          title: '试试夹心款',
-          description: '如果你只吃过原味，不妨尝点新的。haupia（椰子）或卡仕达马拉萨达带来冰凉香滑的内馅，与温热面团形成绝妙反差。这是轻松尝鲜的好办法。',
-        },
-        {
-          title: '点一盒拼盘分享',
-          description: '马拉萨达天生适合分享。点一盒拼盘——几个原味（砂糖）加上几款夹心——大家就能每样咬一口。无论海滩、野餐还是酒店房间都很完美。',
-        },
+        { title: '一个人：1个奶油夹心 $4.95', description: '这是本店点得最多的马拉萨达。拿不定主意就选卡仕达。加一杯拿铁（$6.35），一共$11.30。' },
+        { title: '两三个人：3个奶油夹心 $14.25', description: '卡仕达、紫山药奶油和椰子的味道差别很明显。想在一盒里混搭口味，请在柜台询问。' },
+        { title: '第二选择：冰淇淋三明治 $8.95', description: '把裹糖的马拉萨达切开，夹一球冰淇淋。点得最多的是曲奇奶油，其次是紫山药和椰子。另外还有香草、草莓、巧克力、抹茶和咖啡。配料每种$1.50。冰淇淋化得快，请马上吃。' },
+        { title: '人多：12个经典款$45.00，或12个奶油夹心$57.00', description: '也可以各买6个，$22.50加$28.50，一共$51.00。买得多的话，先打电话确认现有数量。' },
       ],
     },
     faq: {
-      title: '关于威基基马拉萨达的常见问题',
+      title: '威基基马拉萨达常见问题',
       items: [
         {
-          question: '在威基基哪里能吃到最好吃的马拉萨达？',
-          answer: '想在威基基吃现炸温热的马拉萨达，卡拉卡瓦大道上的Kona Coffee Donut? 顺路又轻松——距威基基海滩约5分钟。这里供应原味（砂糖）和夹心马拉萨达，以及麻糬甜甜圈和100%科纳咖啡。马拉萨达最重要的就是新鲜，所以要选现炸、趁热上桌的。',
+          question: '威基基哪里可以买到马拉萨达？',
+          answer: '卡拉卡瓦大道2142号的Kona Coffee Donut?有卖，离威基基海滩步行约5分钟，每天早上7点到晚上9点营业。',
+        },
+        {
+          question: '威基基的马拉萨达多少钱？',
+          answer: '本店经典款每个$3.95，奶油夹心每个$4.95。经典款3个$11.25、6个$22.50、12个$45.00；奶油夹心3个$14.25、6个$28.50、12个$57.00。以上为2026年12月25日的价格。',
+        },
+        {
+          question: '檀香山有名的马拉萨达是哪一家？',
+          answer: '是Leonard\'s Bakery。它于1952年开业，以让马拉萨达在夏威夷流行起来而闻名。地址是933 Kapahulu Ave，官网写的营业时间是每天早上5点30分到晚上7点。我们是另一家店，位于威基基的卡拉卡瓦大道。',
+        },
+        {
+          question: '威基基最好吃的马拉萨达是哪家？',
+          answer: '我们自己也卖，所以不替大家排名。无论在哪家店，都建议买刚炸好不久的，趁热吃。在本店，想吃有馅的选奶油夹心，想吃面团本身就选原味。',
+        },
+        {
+          question: '奶油夹心有哪些口味？',
+          answer: '有六种：卡仕达、紫山药奶油、Nutella、夏威夷果、椰子和红豆，每个$4.95。原味、肉桂和紫山药是没有馅的经典款，每个$3.95。',
+        },
+        {
+          question: '有haupia口味的马拉萨达吗？',
+          answer: '本店菜单上没有haupia。最接近的是椰子奶油夹心，$4.95。',
+        },
+        {
+          question: '能吃到热的马拉萨达吗？',
+          answer: '请在柜台问哪些是最近炸好的。热不热取决于你到店的时间。马拉萨达凉得快，买了请马上吃。',
+        },
+        {
+          question: '晚上也能买到吗？',
+          answer: '可以，每天营业到晚上9点。如果有特别想吃的口味，请早一点来。',
         },
         {
           question: '马拉萨达是什么？',
-          answer: '马拉萨达是一种葡萄牙夏威夷油炸甜甜圈：把轻盈的发酵面团炸至金黄，再裹上砂糖。与中间有孔的经典甜甜圈不同，它没有孔，而且常夹有卡仕达、haupia（椰子）或巧克力。它由19世纪的葡萄牙移民带到夏威夷，如今是备受喜爱的岛屿主食。',
-        },
-        {
-          question: '马拉萨达有夹心吗？',
-          answer: '两种都有。原味马拉萨达是不带夹心、裹糖的原味面团。许多店也提供夹心马拉萨达，馅料有卡仕达、haupia（椰子）、巧克力，以及季节水果和lilikoi（百香果）。初次尝试的话，先来个原味（砂糖），再试一个夹心款。',
-        },
-        {
-          question: '马拉萨达多少钱？',
-          answer: '在Kona Coffee Donut?（威基基），经典砂糖马拉萨达每个$3.95，奶油夹心$4.95。经典款3个$11.25、6个$22.50、12个$45.00；奶油款3个$14.25、6个$28.50、12个$57.00（2026年10月价格）。',
-        },
-        {
-          question: '马拉萨达适合搭配什么？',
-          answer: '咖啡是经典搭配。一个温热裹糖的马拉萨达配一杯顺滑、低酸的100%科纳咖啡，是夏威夷的绝佳组合之一——咖啡恰好平衡甜度。在Kona Coffee Donut? 你可以把两者一起点。',
+          answer: '一种源自葡萄牙、没有洞的圆形甜甜圈，用发酵面团油炸后裹上砂糖。从马德拉和亚速尔群岛来种植园工作的人把它带到了夏威夷。在夏威夷，四旬期前的星期二被称为“马拉萨达日”。',
         },
       ],
     },
     cta: {
-      title: '来威基基尝一个现炸马拉萨达',
-      text: '前往2142 Kalakaua Ave的Kona Coffee Donut?，享用现炸温热的马拉萨达搭配100%科纳咖啡——距威基基海滩约5分钟。',
+      title: '来店里吃马拉萨达',
+      text: '2142 Kalākaua Ave，每天早上7点至晚上9点营业。经典款$3.95，奶油夹心$4.95。',
       menuButton: '查看马拉萨达菜单',
       directionsButton: '获取路线',
     },
@@ -823,8 +579,8 @@ const content = {
 const blogPostingSchema = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
-  headline: 'Best Malasadas in Waikiki (2026): Fresh Portuguese-Hawaiian Donuts',
-  description: 'Where to get the best malasadas in Waikiki. What makes a great malasada, flavors and fillings to try, and where to find fresh malasadas paired with 100% Kona coffee near Waikiki Beach.',
+  headline: 'Malasadas in Waikiki: Where to Buy One and What to Order',
+  description: 'Malasadas within walking distance in Waikiki: classic $3.95, cream $4.95, prices for 3, 6 and 12, all six cream fillings, and when to come. 2142 Kalākaua Ave, open 7 AM to 9 PM.',
   image: 'https://www.konacoffeedonut.com/images/blog/best-malasadas-waikiki.jpeg',
   author: {
     '@type': 'Organization',
@@ -840,12 +596,12 @@ const blogPostingSchema = {
     },
   },
   datePublished: '2026-06-22',
-  dateModified: '2026-10-15',
+  dateModified: '2026-12-25',
   mainEntityOfPage: {
     '@type': 'WebPage',
     '@id': 'https://www.konacoffeedonut.com/en/blog/best-malasadas-waikiki',
   },
-  keywords: 'best malasadas waikiki, malasada waikiki, fresh malasadas waikiki, where to get malasadas in waikiki, malasada, kona coffee donut',
+  keywords: 'malasadas waikiki, malasadas in waikiki, malasada waikiki, best malasadas waikiki, malasadas near me, famous malasadas in honolulu, kona coffee donut',
   wordCount: 1200,
   inLanguage: 'en-US',
 };
@@ -856,10 +612,66 @@ const faqSchema = {
   mainEntity: [
     {
       '@type': 'Question',
-      name: 'Where can I get the best malasadas in Waikiki?',
+      name: 'Where can I get malasadas near me in Waikiki?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Kona Coffee Donut? at 2142 Kalākaua Ave — about 5 minutes from Waikiki Beach — sells classic sugar malasadas for $3.95 and cream-filled malasadas for $4.95, plus 3-, 6- and 12-packs and the Malasada Ice Cream Sandwich ($8.95). It is open 7 AM to 9 PM daily, later than most Waikiki bakeries. With any malasada, freshness matters most.',
+        text: 'Kona Coffee Donut? sells malasadas at 2142 Kalākaua Ave, about a 5-minute walk from Waikīkī Beach. We are open 7 AM to 9 PM every day.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'How much is a malasada in Waikiki?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'With us, a classic is $3.95 and a cream is $4.95. Classic packs are $11.25 for 3, $22.50 for 6 and $45.00 for 12. Cream packs are $14.25 for 3, $28.50 for 6 and $57.00 for 12. Prices checked December 25, 2026.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'What are the famous malasadas in Honolulu?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: "Leonard's Bakery, which opened in 1952, is known for popularizing the malasada in Hawaiʻi. The shop is at 933 Kapahulu Ave, and its website lists hours of 5:30 AM to 7 PM daily. We are a different shop, on Kalākaua Avenue in Waikīkī.",
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Which malasadas are the best in Waikiki?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'We sell them, so we are not the ones to rank them. A useful test at any shop is to buy one that was fried recently and eat it warm. At our counter, start with a cream malasada for a filling or an Original for the dough.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'What fillings do your malasadas come in?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Six: Custard, Ube Cream, Nutella, Macadamia Nut, Coconut and Red Bean. Each is $4.95. Original, Cinnamon and Ube are classics with no filling, at $3.95.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Do you have haupia malasadas?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Haupia is not on our menu. Our closest flavor is the Coconut cream malasada, $4.95.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Can I get a hot malasada?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Ask at the counter which ones were fried last. How warm yours is depends on when you walk in. Eat it right away, because it cools quickly.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Can I buy malasadas at night in Waikiki?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes, until 9 PM, every day. Come earlier in the evening if you want one certain flavor.',
       },
     },
     {
@@ -867,31 +679,7 @@ const faqSchema = {
       name: 'What is a malasada?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'A malasada is a Portuguese-Hawaiian fried donut: a ball of light yeast dough fried until golden and rolled in sugar. Unlike a classic ring donut, it has no hole and is often filled with custard, haupia (coconut), or chocolate. It was brought to Hawaii by Portuguese immigrants in the 1800s and is now a beloved island staple.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Are malasadas filled?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'They can be both. The original malasada is plain dough rolled in sugar with no filling. Many shops also offer filled malasadas with custard, haupia (coconut), chocolate, or seasonal fruit and lilikoi (passion fruit). If you are new to malasadas, try an original sugar first, then a filled one.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'How much is a malasada?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'At Kona Coffee Donut? in Waikiki, a classic sugar malasada is $3.95 and a cream-filled malasada is $4.95. Classic boxes are $11.25 for 3, $22.50 for 6 and $45.00 for a dozen; cream-filled boxes are $14.25 for 3, $28.50 for 6 and $57.00 for 12 (prices checked October 2026).',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'What pairs well with malasadas?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Coffee is the classic pairing. A warm, sugar-rolled malasada with a cup of smooth, low-acid 100% Kona coffee is one of the great Hawaii combinations — the coffee balances the sweetness perfectly. At Kona Coffee Donut? you can order both together.',
+        text: 'A round Portuguese donut with no hole, made from yeast dough, fried and rolled in sugar. Plantation workers from Madeira and the Azores brought it to Hawaiʻi. In Hawaiʻi, the Tuesday before Lent is called Malasada Day.',
       },
     },
   ],
@@ -932,7 +720,7 @@ export default function BestMalasadasWaikikiPage() {
       <div className="relative w-full h-[300px] md:h-[400px] overflow-hidden">
         <Image
           src="/images/blog/best-malasadas-waikiki.jpeg"
-          alt="Best Malasadas Waikiki — Kona Coffee Donut? in Waikiki"
+          alt="Malasadas at Kona Coffee Donut? in Waikiki"
           fill
           className="object-cover"
           priority
@@ -1000,7 +788,7 @@ export default function BestMalasadasWaikikiPage() {
           </motion.div>
         </section>
 
-        {/* History of the Malasada */}
+        {/* Classic or Cream */}
         <section className="py-16 px-4">
           <div className="max-w-4xl mx-auto">
             <motion.div {...fadeUp}>
@@ -1026,7 +814,7 @@ export default function BestMalasadasWaikikiPage() {
           </div>
         </section>
 
-        {/* Comparison Table */}
+        {/* Price Table */}
         <section className="py-16 px-4 bg-gradient-to-b from-sky-50/50 to-purple-50/50">
           <div className="max-w-5xl mx-auto">
             <motion.div {...fadeUp} className="text-center mb-12">
@@ -1104,7 +892,7 @@ export default function BestMalasadasWaikikiPage() {
           </div>
         </section>
 
-        {/* Why Get Malasadas in Waikiki */}
+        {/* When to Come */}
         <section className="py-16 px-4 bg-gradient-to-b from-indigo-50/50 to-sky-50/50">
           <div className="max-w-5xl mx-auto">
             <motion.div {...fadeUp} className="text-center mb-12">
@@ -1170,7 +958,7 @@ export default function BestMalasadasWaikikiPage() {
           </div>
         </section>
 
-        {/* How to Enjoy a Malasada */}
+        {/* What to Order */}
         <section className="py-16 px-4 bg-gradient-to-b from-purple-50/30 to-sky-50/30">
           <div className="max-w-5xl mx-auto">
             <motion.div {...fadeUp} className="text-center mb-12">
