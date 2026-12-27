@@ -5,18 +5,18 @@ const siteUrl = 'https://www.konacoffeedonut.com';
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const titles: Record<string, string> = {
-    en: 'Where to Try Real Kona Coffee in Waikiki 2026',
-    ja: 'ワイキキで本物のコナコーヒーを飲める場所 | Kona Coffee Donut',
-    ko: '와이키키에서 정통 코나커피 마시는 곳 | Kona Coffee Donut',
-    zh: '威基基哪里能喝到真正的科纳咖啡 | Kona Coffee Donut',
-    es: 'Dónde Probar Café Kona Real en Waikiki | Kona Coffee Donut',
+    en: 'Kona Coffee in Waikiki: Where to Drink It and What to Order',
+    ja: 'コナコーヒーをワイキキで飲むなら：値段と100%コナの見分け方',
+    ko: '하와이 와이키키 코나커피: 마실 곳, 가격, 100% 코나 구별법',
+    zh: '威基基科纳咖啡：哪里喝、多少钱、怎么认100%科纳',
+    es: 'Café Kona en Waikiki: dónde tomarlo, precios y qué pedir',
   };
   const descriptions: Record<string, string> = {
-    en: "Skip the chains — find Kona coffee in Waikiki at Kona Coffee Donut on Kalākaua Avenue. Pour-over, espresso, lattes, and beans to take home. Open 7 AM–9 PM.",
-    ja: '大手チェーンを超えて — カラカウア通りでホノルルコーヒーを。ハワイ島コナ地区で育った世界的に有名なコナコーヒー。観光地で売られている「コナブレンド」の多くは実際には10%しかコナ豆を含まないこともあります。',
-    ko: '대형 체인을 넘어 — 칼라카우아 거리에서 호놀룰루 커피를. 하와이 빅아일랜드 코나 지역에서 자란 세계적인 코나커피. 관광지의 "코나 블렌드"는 실제로는 10%만 진짜 코나일 수 있습니다.',
-    zh: '超越大型连锁 — 在卡拉考阿大道找到檀香山咖啡。世界闻名的科纳咖啡产自夏威夷大岛。许多旅游地的"科纳混合咖啡"实际只含10%科纳豆。',
-    es: 'Más allá de las cadenas — Honolulu Coffee en Kalākaua. El famoso café Kona se cultiva en la Isla Grande de Hawái.',
+    en: 'Kona coffee in Waikiki from 7 AM at 2142 Kalākaua Ave: a cup is $7.00, cold brew from $6.95, pour over from $10.95. How to tell 100% Kona from a blend.',
+    ja: 'ワイキキビーチから徒歩約5分、カラカウア通りのKona Coffee Donut。コナコーヒー1杯$7.00、コールドブリュー$6.95から、プアオーバー$10.95から。100%コナとブレンドの見分け方も紹介。毎日朝7時〜夜9時。',
+    ko: '칼라카우아 거리 Kona Coffee Donut. 코나커피 한 잔 $7.00, 콜드브루 $6.95부터, 푸어오버 $10.95부터. 메뉴판에서 100% 코나 구별하는 법까지. 와이키키 비치에서 걸어서 약 5분, 매일 아침 7시~밤 9시.',
+    zh: '卡拉考阿大道2142号 Kona Coffee Donut。科纳咖啡一杯$7.00，冷萃$6.95起，手冲$10.95起。教你从菜单上分辨100%科纳和拼配。距威基基海滩步行约5分钟，每天早7点到晚9点。',
+    es: 'Kona Coffee Donut, 2142 Kalākaua Ave. Taza de café Kona a $7.00, cold brew desde $6.95 y pour over desde $10.95. Cómo reconocer el 100% Kona. De 7 AM a 9 PM.',
   };
   const title = titles[locale] || titles.en;
   const description = descriptions[locale] || descriptions.en;
@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     keywords: [
       'kona coffee waikiki',
       'where to get kona coffee',
-      'best kona coffee in waikiki',
+      'kona coffee near me',
       'real kona coffee',
       'honolulu coffee waikiki',
       'kona coffee shop near me',
