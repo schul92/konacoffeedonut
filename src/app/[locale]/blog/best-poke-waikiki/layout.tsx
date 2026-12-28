@@ -6,29 +6,29 @@ const image = '/images/blog/best-poke-waikiki.jpg';
 
 const meta = {
   en: {
-    title: 'Best Poke in Waikiki (2026): Where Locals Actually Buy Ahi Poke',
+    title: 'Best Poke in Waikiki: Where to Buy It and What to Order',
     description:
-      'The best poke in Waikiki and Kapahulu — Maguro Brothers, Ono Seafood, Foodland counters — plus what real Hawaiian poke is, how to order by the pound, 2026 prices, and where to get dessert after.',
+      'Where to get a poke bowl or poke by the pound in Waikiki: counters with addresses, which style to order first, and how to keep it cold at the beach.',
   },
   ja: {
-    title: 'ワイキキのポケおすすめ（2026）：ローカルが実際に買う店・注文の仕方・相場',
+    title: 'ワイキキのポケおすすめ：買えるお店の住所と頼み方',
     description:
-      'ワイキキとカパフルで美味しいポケが買える店（Maguro Brothers、Ono Seafood、Foodland）、本物のハワイアンポケとは、量り売りの注文方法、2026年の相場、食後のデザートまで。',
+      'ワイキキでポケボウルや量り売りのポケが買えるお店を住所つきで紹介。初めてなら醤油アヒから。英語での頼み方、ビーチで食べるときの注意、日曜に買えるお店もまとめました。',
   },
   ko: {
-    title: '와이키키 포케 맛집 (2026): 로컬이 실제로 사는 곳·주문법·가격',
+    title: '와이키키 포케 맛집: 파는 곳 주소와 주문하는 법',
     description:
-      '와이키키·카파훌루에서 진짜 포케를 파는 곳(Maguro Brothers, Ono Seafood, Foodland), 하와이안 포케란 무엇인지, 무게 단위 주문법, 2026 가격대, 식후 디저트까지.',
+      '와이키키에서 포케볼과 무게 단위 포케를 파는 곳을 주소와 함께 정리했습니다. 처음 먹기 좋은 맛, 영어 주문 표현, 해변에서 먹을 때 주의할 점, 일요일에 여는 곳까지.',
   },
   zh: {
-    title: '威基基最好的Poke（2026）：本地人真正去买的地方、怎么点、价格',
+    title: '威基基哪里吃poke：店铺地址、口味和点单方法',
     description:
-      '威基基和Kapahulu哪里买真正的夏威夷poke（Maguro Brothers、Ono Seafood、Foodland），什么是正宗poke，按磅怎么点，2026年价格，以及饭后甜品去哪。',
+      '威基基哪里能买到poke盖饭和按磅卖的poke：店铺地址、第一次该点哪种口味、用英语怎么点、带去海滩要注意什么，还有周日开门的店。',
   },
   es: {
-    title: 'El mejor poke de Waikiki (2026): dónde lo compran los locales',
+    title: 'El mejor poke en Waikiki: dónde comprarlo y qué pedir',
     description:
-      'Dónde comprar poke de verdad en Waikiki y Kapahulu (Maguro Brothers, Ono Seafood, Foodland), qué es el poke hawaiano, cómo pedirlo por libra, precios 2026 y dónde ir de postre.',
+      'Dónde comer un poke bowl o comprar poke por libra en Waikiki: direcciones, qué sabor pedir primero, cómo pedir en inglés y cómo llevarlo a la playa.',
   },
 };
 
