@@ -5,18 +5,18 @@ const siteUrl = 'https://www.konacoffeedonut.com';
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const titles: Record<string, string> = {
-    en: 'Best Acai Bowls in Waikiki 2026: Where to Find Fresh Hawaiian Acai',
-    ja: 'ワイキキで美味しいアサイーボウル | Kona Coffee Donut',
-    ko: '와이키키 베스트 아사이볼 | Kona Coffee Donut',
-    zh: '威基基最佳巴西莓碗 | Kona Coffee Donut',
-    es: 'Mejores Acai Bowls en Waikiki | Kona Coffee Donut',
+    en: 'Best Acai Bowl in Waikiki? 3 Bowls, Toppings and Prices',
+    ja: 'ワイキキのアサイーボウルおすすめ3種：具材・値段・営業時間',
+    ko: '와이키키 아사이볼 맛집 찾는다면: 3가지 메뉴와 토핑, 가격',
+    zh: '威基基巴西莓碗怎么选：3款配料、价格与营业时间',
+    es: 'Acai bowl en Waikiki: 3 opciones, ingredientes y precios',
   };
   const descriptions: Record<string, string> = {
-    en: "The best acai bowls in Waikiki — fresh acai blended thick, topped with banana, granola, coconut, honey. Walking distance from Waikiki Beach. Open 7 AM–9 PM.",
-    ja: '新鮮ブレンドの濃厚アサイーとトッピング。ワイキキにアサイーボウルは多いですが、品質はピンキリ。本物の濃厚アサイーボウルの見分け方とおすすめスポットをご紹介。',
-    ko: '신선하게 블렌딩한 진한 아사이. 와이키키 아사이볼은 많지만 품질은 천차만별. 진짜 진한 아사이볼 알아보는 법과 추천 매장.',
-    zh: '新鲜调制的浓郁巴西莓。威基基的巴西莓碗很多，但品质参差。本指南教您辨别真正的浓郁巴西莓碗。',
-    es: 'Acai mezclado fresco, espeso y con toppings. Los acai bowls en Waikiki varían mucho en calidad. Esta guía te ayuda a encontrar los reales.',
+    en: 'Three acai bowls at 2142 Kalākaua Ave, Waikiki, from $14.95 each. See the base and toppings, which suits breakfast or dessert. Open daily 7 AM to 9 PM.',
+    ja: 'ワイキキのカラカウア通り2142番地で食べられるアサイーボウル3種、各$14.95から。ベースと具材、朝食向きとデザート向きの選び方を紹介。毎日7時〜21時、ビーチから徒歩約5分。',
+    ko: '와이키키 칼라카우아 2142번지 아사이볼 3가지, 각 $14.95부터. 베이스와 토핑, 아침용과 디저트용 고르는 법을 정리했습니다. 매일 오전 7시~오후 9시, 해변에서 걸어서 약 5분.',
+    zh: '威基基卡拉卡瓦大道2142号的三款巴西莓碗，每碗$14.95起。看清底料和配料，早餐选哪款、甜品选哪款。每天7点至21点营业，离海滩步行约5分钟。',
+    es: 'Tres acai bowls en 2142 Kalākaua Ave, Waikiki, desde $14.95 cada uno. Qué base y toppings llevan, cuál elegir para desayunar y cuál de postre. De 7 AM a 9 PM.',
   };
   const title = titles[locale] || titles.en;
   const description = descriptions[locale] || descriptions.en;
@@ -25,8 +25,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title, description,
     keywords: [
       'best acai bowl waikiki', 'acai bowl waikiki', 'acai bowl honolulu',
-      'acai near me waikiki', 'hawaiian acai bowl', 'fresh acai waikiki',
-      'best acai hawaii', 'healthy breakfast waikiki',
+      'best acai bowl waikiki beach', 'acai bowl waikiki open now', 'acai near me waikiki',
+      'ワイキキ アサイーボウル', '와이키키 아사이볼',
     ],
     openGraph: {
       type: 'article', locale: localeMap[locale] || 'en_US',
