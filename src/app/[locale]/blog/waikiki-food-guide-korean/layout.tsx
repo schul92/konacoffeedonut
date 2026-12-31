@@ -6,17 +6,17 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
 
   const titles: Record<string, string> = {
-    ko: '와이키키 맛집 완벽 가이드 2026: 코나 커피부터 말라사다까지 | Kona Coffee Donut',
-    en: 'Waikiki Food Guide 2026 for Korean Tourists: Kona Coffee, Malasada & More',
-    ja: 'ワイキキグルメガイド2026：コナコーヒーからマラサダまで完全攻略',
-    zh: '威基基美食指南2026：从科纳咖啡到马拉萨达完全攻略',
+    ko: '와이키키 커피 맛집과 카페: 메뉴, 가격, 주문 방법',
+    en: 'Waikiki Cafe Guide for Korean Visitors: Menu and Prices',
+    ja: 'ワイキキのカフェ案内：メニュー、値段、注文のしかた',
+    zh: '威基基咖啡馆指南：点什么、多少钱、怎么点',
   };
 
   const descriptions: Record<string, string> = {
-    ko: '2026년 와이키키 맛집 추천! 하와이 코나 커피, 말라사다, 모찌 도넛, 빙수 등 꼭 먹어야 할 음식 총정리. 가격, 위치, 팁 문화까지 한국 관광객을 위한 완벽 가이드.',
-    en: 'Complete Waikiki food guide for Korean tourists. Best Kona coffee, malasada, mochi donuts, bingsu & more. Prices, locations, and tips for 2026.',
-    ja: '2026年ワイキキグルメ完全ガイド。コナコーヒー、マラサダ、モチドーナツ、ビンスなど必食グルメを網羅。韓国人観光客向けの価格・場所・チップ情報も。',
-    zh: '2026年威基基美食完全指南。科纳咖啡、马拉萨达、麻糬甜甜圈、刨冰等必吃美食总汇。价格、位置、小费文化等韩国游客实用信息。',
+    ko: '와이키키 카페에서 라떼($6.35부터), 코나 커피($7.00), 말라사다, 아사이볼, 빙수를 주문하는 방법. 세금과 팁 계산, 해변 근처 카페 위치까지 정리했습니다. 매일 오전 7시부터.',
+    en: 'What to order at a Waikiki cafe and what it costs: lattes from $6.35, Kona coffee, malasadas, açaí and shave ice, with tax and tips explained.',
+    ja: 'ワイキキのカフェでの頼み方と値段。ラテ$6.35〜、コナコーヒー$7.00、マラサダ$3.95〜、アサイーボウル、かき氷。税金とチップの計算、ビーチに近いカフェの場所も。毎日7時開店。',
+    zh: '威基基咖啡馆点单指南：拿铁$6.35起，科纳咖啡$7.00，马拉萨达$3.95起，还有巴西莓碗和刨冰。税和小费怎么算，海滩附近的咖啡馆在哪里。每天7点开门。',
   };
 
   const title = titles[locale] || titles.ko;
@@ -33,24 +33,19 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title,
     description,
     keywords: [
-      '와이키키 맛집',
-      '코나커피',
-      '코나 커피',
-      '말라사다',
-      '하와이 코나 커피',
-      '코나 카페',
-      '하와이 커피',
-      '하와이코나커피',
-      '하와이 원두',
-      'waikiki food guide korean',
-      'kona coffee waikiki',
-      'malasada hawaii',
-      'mochi donut waikiki',
-      'bingsu waikiki',
+      '와이키키 커피 맛집',
       '와이키키 카페',
-      '하와이 맛집 추천',
-      '와이키키 먹거리',
-      '하와이 여행 음식',
+      '와이키키 커피숍',
+      '와이키키 해변 카페',
+      '하와이 말라사다 맛집',
+      '와이키키 맛집 지도',
+      '와이키키 맛집',
+      '코나 커피',
+      '와이키키 아사이볼',
+      '와이키키 빙수',
+      'waikiki cafe guide',
+      'kona coffee waikiki',
+      'malasada waikiki',
     ],
     openGraph: {
       type: 'article',
