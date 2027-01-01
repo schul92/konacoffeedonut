@@ -4,29 +4,29 @@ const siteUrl = 'https://www.konacoffeedonut.com';
 
 const meta = {
   en: {
-    title: 'Best Mochi Donuts in Waikiki (2026): 24 Fresh Rice-Flour Flavors',
+    title: 'Mochi Donuts in Waikīkī, Honolulu: Where to Buy and Prices',
     description:
-      'Where to get the best mochi donuts in Waikiki — fresh rice-flour pon-de-ring donuts, crispy outside and chewy inside, in 24 flavors. On Kalākaua Ave, paired with 100% Kona coffee. Open 7 AM–9 PM.',
+      'Mochi donuts in Waikīkī at 2142 Kalākaua Ave: $3.95 each, $11.25 for three, $22.50 for six. How to fill a mixed box and when the choice is widest.',
   },
   ja: {
-    title: 'ワイキキで人気のモチドーナツ｜米粉の本格24フレーバー (2026)',
+    title: 'ワイキキのモチドーナツ｜買える場所と値段、味の選び方',
     description:
-      'ワイキキでモチドーナツを食べるならここ。米粉(もち粉)で作る外はカリッ・中はモチモチのポンデリング系ドーナツが24種類。カラカウア通りで100%コナコーヒーと一緒にどうぞ。7時〜21時営業。',
+      'ワイキキでモチドーナツを買うなら2142 Kalākaua Aveへ。1個$3.95、3個$11.25、6個$22.50、12個$45.00。味の組み合わせ方と種類が多い時間帯も紹介。ビーチから徒歩約5分、毎日7時〜21時営業。',
   },
   ko: {
-    title: '와이키키 모찌도넛 맛집｜쌀가루 24가지 맛 (2026)',
+    title: '와이키키 모찌도넛 파는 곳과 가격, 맛 고르는 법',
     description:
-      '와이키키에서 모찌도넛 먹는 곳 — 쌀가루(찹쌀가루)로 만들어 겉은 바삭, 속은 쫄깃한 폰데링 도넛 24가지 맛. 칼라카우아 애비뉴에서 100% 코나커피와 함께 즐기세요. 오전 7시–오후 9시 영업.',
+      '와이키키 모찌도넛은 2142 Kalākaua Ave에서. 1개 $3.95, 3개 $11.25, 6개 $22.50, 12개 $45.00. 여러 맛으로 상자 채우는 법과 맛이 가장 다양한 시간을 정리했습니다. 매일 오전 7시~오후 9시.',
   },
   zh: {
-    title: '威基基最好吃的麻糬甜甜圈｜米粉24种口味 (2026)',
+    title: '威基基麻糬甜甜圈：哪里买、价格和口味搭配',
     description:
-      '在威基基哪里能吃到最好的麻糬甜甜圈？用米粉(糯米粉)制作、外酥内Q的pon-de-ring甜甜圈，共24种口味。位于卡拉卡瓦大道，可搭配100%科纳咖啡。营业时间7点–21点。',
+      '威基基麻糬甜甜圈，地址2142 Kalākaua Ave。1个$3.95，3个$11.25，6个$22.50，12个$45.00。介绍一盒怎么混搭口味、几点来选择最多。距海滩步行约5分钟，每天7点至21点营业。',
   },
   es: {
-    title: 'Mejores Mochi Donuts en Waikiki (2026): 24 Sabores de Harina de Arroz',
+    title: 'Mochi donuts en Waikīkī: dónde comprarlos y precios',
     description:
-      'Dónde comer los mejores mochi donuts en Waikiki — donas pon-de-ring de harina de arroz, crujientes por fuera y masticables por dentro, en 24 sabores. En Kalākaua Ave con café 100% Kona. Abierto 7 AM–9 PM.',
+      'Mochi donuts en Waikīkī, en 2142 Kalākaua Ave: $3.95 cada uno, $11.25 por tres, $22.50 por seis. Cómo armar una caja surtida y a qué hora hay más sabores.',
   },
 };
 
@@ -64,7 +64,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
           url: '/images/blog/best-mochi-donuts-waikiki.jpeg',
           width: 1200,
           height: 675,
-          alt: 'Best mochi donuts in Waikiki — fresh rice-flour pon-de-ring donuts in ube, matcha, cookies and creme, and more',
+          alt: 'Five mochi donuts on a plate (matcha, strawberry, dark chocolate, ube, cookies & creme) next to an iced coffee',
         },
       ],
     },
